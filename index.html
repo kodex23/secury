@@ -1,0 +1,1666 @@
+<!DOCTYPE html>
+<html lang="en" class="dark" data-scrapbook-source="" data-scrapbook-create="20251226003626522"
+  data-scrapbook-adoptedstylesheet-0=":host { z-index: var(--apkt-tokens-core-zIndex); display: block; backface-visibility: hidden; position: fixed; inset: 0px; pointer-events: none; opacity: 0; background-color: var(--apkt-tokens-theme-overlay); backdrop-filter: blur(0px); transition: opacity var(--apkt-durations-lg) var(--apkt-easings-ease-out-power-2),
+      backdrop-filter var(--apkt-durations-lg)
+        var(--apkt-easings-ease-out-power-2); will-change: opacity; }
+
+:host(.open) { opacity: 1; backdrop-filter: blur(8px); }
+
+:host(.appkit-modal) { position: relative; pointer-events: unset; background: none; width: 100%; opacity: 1; }
+
+wui-card { max-width: var(--apkt-modal-width); width: 100%; position: relative; outline: none; transform: translateY(4px); box-shadow: rgba(0, 0, 0, 0.05) 0px 2px 8px 0px; transition: transform var(--apkt-durations-lg)
+        var(--apkt-easings-ease-out-power-2),
+      border-radius var(--apkt-durations-lg)
+        var(--apkt-easings-ease-out-power-1),
+      background-color var(--apkt-durations-lg)
+        var(--apkt-easings-ease-out-power-1),
+      box-shadow var(--apkt-durations-lg)
+        var(--apkt-easings-ease-out-power-1); will-change: border-radius, background-color, transform, box-shadow; background-color: var(--apkt-tokens-theme-backgroundPrimary); padding: var(--apkt-spacing-1); box-sizing: border-box; }
+
+:host(.open) wui-card { transform: translateY(0px); }
+
+wui-card::before { z-index: 1; pointer-events: none; content: &quot;&quot;; position: absolute; inset: 0px; border-radius: clamp(0px, var(--apkt-borderRadius-8), 44px); transition-property: ; transition-duration: ; transition-timing-function: ; transition-behavior: ; transition-delay: var(--apkt-durations-md); will-change: box-shadow; }
+
+:host([data-border=&quot;true&quot;]) wui-card::before { box-shadow: inset 0px 0px 0px 4px var(--apkt-tokens-theme-foregroundSecondary); }
+
+:host([data-border=&quot;false&quot;]) wui-card::before { box-shadow: inset 0px 0px 0px 1px var(--apkt-tokens-theme-borderPrimaryDark); }
+
+:host([data-border=&quot;true&quot;]) wui-card { animation-name: ; animation-duration: ; animation-timing-function: ; animation-iteration-count: ; animation-direction: ; animation-play-state: ; animation-fill-mode: backwards, both; animation-delay: var(--apkt-duration-dynamic); }
+
+:host([data-border=&quot;false&quot;]) wui-card { animation-name: ; animation-duration: ; animation-timing-function: ; animation-iteration-count: ; animation-direction: ; animation-play-state: ; animation-fill-mode: backwards, both; animation-delay: 0s; }
+
+:host(.appkit-modal) wui-card { max-width: var(--apkt-modal-width); }
+
+wui-card[shake=&quot;true&quot;] { animation: fade-in var(--apkt-durations-lg) var(--apkt-easings-ease-out-power-2),
+      w3m-shake var(--apkt-durations-xl)
+        var(--apkt-easings-ease-out-power-2); }
+
+wui-flex { overflow: hidden auto; display: flex; align-items: center; justify-content: center; width: 100%; height: 100%; }
+
+@media (max-height: 700px) and (min-width: 431px) {
+  wui-flex { align-items: flex-start; }
+  wui-card { margin: var(--apkt-spacing-6) 0px; }
+}
+
+@media (max-width: 430px) {
+  wui-flex { align-items: flex-end; }
+  wui-card { max-width: 100%; border-bottom-left-radius: var(--local-border-bottom-mobile-radius); border-bottom-right-radius: var(--local-border-bottom-mobile-radius); border-bottom: medium; }
+  wui-card[shake=&quot;true&quot;] { animation: w3m-shake 0.5s var(--apkt-easings-ease-out-power-2); }
+}
+
+@keyframes fade-in {
+  0% { transform: scale(0.99) translateY(4px); }
+  100% { transform: scale(1) translateY(0px); }
+}
+
+@keyframes w3m-shake {
+  0% { transform: scale(1) rotate(0deg); }
+  20% { transform: scale(1) rotate(-1deg); }
+  40% { transform: scale(1) rotate(1.5deg); }
+  60% { transform: scale(1) rotate(-1.5deg); }
+  80% { transform: scale(1) rotate(1deg); }
+  100% { transform: scale(1) rotate(0deg); }
+}
+
+@keyframes card-background-border {
+  0% { background-color: var(--apkt-tokens-theme-backgroundPrimary); }
+  100% { background-color: var(--apkt-tokens-theme-foregroundSecondary); }
+}
+
+@keyframes card-background-default {
+  0% { background-color: var(--apkt-tokens-theme-foregroundSecondary); }
+  100% { background-color: var(--apkt-tokens-theme-backgroundPrimary); }
+}">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- Primary Meta -->
+  <title>Secury Wallet ($SEC) Token Presale | Crypto Presale Access</title>
+  <meta name="description"
+    content="Join the Secury Wallet ($SEC) presale. The first multichain crypto wallet with Chat to Pay. Stake during presale and enter at the early price.">
+  <link rel="canonical" href="">
+
+  <!-- Open Graph / Telegram -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="">
+  <meta property="og:title" content="Secury Wallet ($SEC) Token Presale | Crypto Presale Access">
+  <meta property="og:description"
+    content="Join the Secury Wallet ($SEC) presale. The first multichain crypto wallet with Chat to Pay. Stake during presale and enter at the early price.">
+  <meta property="og:image" content="og-presale.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Secury Wallet ($SEC) Token Presale | Crypto Presale Access">
+  <meta name="twitter:description"
+    content="Join the Secury Wallet ($SEC) presale. The first multichain crypto wallet with Chat to Pay. Stake during presale and enter at the early price.">
+  <meta name="twitter:image" content="og-presale.jpg">
+
+  <!-- Poppins Font -->
+
+
+  <link href="css2.css" rel="stylesheet">
+
+  <!-- META PIXEL -->
+
+
+  <!-- Buffer polyfill for Solana - must load before any modules -->
+
+
+  <link rel="stylesheet" href="index-ffAKxKgJ.css">
+  <style>
+    @font-face {
+      font-family: 'KHTeka';
+      src:
+        url("") format('woff2'),
+        url("") format('woff');
+      font-weight: 400;
+      font-style: normal;
+      font-display: swap;
+    }
+
+    @font-face {
+      font-family: 'KHTeka';
+      src:
+        url("") format('woff2'),
+        url("") format('woff');
+      font-weight: 300;
+      font-style: normal;
+    }
+
+    @font-face {
+      font-family: 'KHTekaMono';
+      src:
+        url("") format('woff2'),
+        url("") format('woff');
+      font-weight: 400;
+      font-style: normal;
+    }
+
+    @font-face {
+      font-family: 'KHTeka';
+      src:
+        url("") format('woff2'),
+        url("") format('woff');
+      font-weight: 400;
+      font-style: normal;
+    }
+
+
+    @keyframes w3m-shake {
+      0% {
+        transform: scale(1) rotate(0deg);
+      }
+
+      20% {
+        transform: scale(1) rotate(-1deg);
+      }
+
+      40% {
+        transform: scale(1) rotate(1.5deg);
+      }
+
+      60% {
+        transform: scale(1) rotate(-1.5deg);
+      }
+
+      80% {
+        transform: scale(1) rotate(1deg);
+      }
+
+      100% {
+        transform: scale(1) rotate(0deg);
+      }
+    }
+
+    @keyframes w3m-iframe-fade-out {
+      0% {
+        opacity: 1;
+      }
+
+      100% {
+        opacity: 0;
+      }
+    }
+
+    @keyframes w3m-iframe-zoom-in {
+      0% {
+        transform: translateY(50px);
+        opacity: 0;
+      }
+
+      100% {
+        transform: translateY(0px);
+        opacity: 1;
+      }
+    }
+
+    @keyframes w3m-iframe-zoom-in-mobile {
+      0% {
+        transform: scale(0.95);
+        opacity: 0;
+      }
+
+      100% {
+        transform: scale(1);
+        opacity: 1;
+      }
+    }
+
+    :root {
+      --apkt-modal-width: 370px;
+
+      --apkt-visual-size-inherit: inherit;
+      --apkt-visual-size-sm: 40px;
+      --apkt-visual-size-md: 55px;
+      --apkt-visual-size-lg: 80px;
+
+      --apkt-path-network-sm: path('M15.4 2.1a5.21 5.21 0 0 1 5.2 0l11.61 6.7a5.21 5.21 0 0 1 2.61 4.52v13.4c0 1.87-1 3.59-2.6 4.52l-11.61 6.7c-1.62.93-3.6.93-5.22 0l-11.6-6.7a5.21 5.21 0 0 1-2.61-4.51v-13.4c0-1.87 1-3.6 2.6-4.52L15.4 2.1Z'
+        );
+
+      --apkt-path-network-md: path('M43.4605 10.7248L28.0485 1.61089C25.5438 0.129705 22.4562 0.129705 19.9515 1.61088L4.53951 10.7248C2.03626 12.2051 0.5 14.9365 0.5 17.886V36.1139C0.5 39.0635 2.03626 41.7949 4.53951 43.2752L19.9515 52.3891C22.4562 53.8703 25.5438 53.8703 28.0485 52.3891L43.4605 43.2752C45.9637 41.7949 47.5 39.0635 47.5 36.114V17.8861C47.5 14.9365 45.9637 12.2051 43.4605 10.7248Z'
+        );
+
+      --apkt-path-network-lg: path('M78.3244 18.926L50.1808 2.45078C45.7376 -0.150261 40.2624 -0.150262 35.8192 2.45078L7.6756 18.926C3.23322 21.5266 0.5 26.3301 0.5 31.5248V64.4752C0.5 69.6699 3.23322 74.4734 7.6756 77.074L35.8192 93.5492C40.2624 96.1503 45.7376 96.1503 50.1808 93.5492L78.3244 77.074C82.7668 74.4734 85.5 69.6699 85.5 64.4752V31.5248C85.5 26.3301 82.7668 21.5266 78.3244 18.926Z'
+        );
+
+      --apkt-width-network-sm: 36px;
+      --apkt-width-network-md: 48px;
+      --apkt-width-network-lg: 86px;
+
+      --apkt-duration-dynamic: 0ms;
+      --apkt-height-network-sm: 40px;
+      --apkt-height-network-md: 54px;
+      --apkt-height-network-lg: 96px;
+    }
+  </style>
+  <style media="enabled">
+    :root {}
+  </style>
+  <style>
+    :root {}
+  </style>
+  <style>
+    :root {
+      --apkt-colors-black: #202020;
+      --apkt-colors-white: #FFFFFF;
+      --apkt-colors-white010: rgba(255, 255, 255, 0.1);
+      --apkt-colors-accent010: rgba(9, 136, 240, 0.1);
+      --apkt-colors-accent020: rgba(9, 136, 240, 0.2);
+      --apkt-colors-accent030: rgba(9, 136, 240, 0.3);
+      --apkt-colors-accent040: rgba(9, 136, 240, 0.4);
+      --apkt-colors-accent050: rgba(9, 136, 240, 0.5);
+      --apkt-colors-accent060: rgba(9, 136, 240, 0.6);
+      --apkt-colors-accent070: rgba(9, 136, 240, 0.7);
+      --apkt-colors-accent080: rgba(9, 136, 240, 0.8);
+      --apkt-colors-accent090: rgba(9, 136, 240, 0.9);
+      --apkt-colors-accent100: rgba(9, 136, 240, 1.0);
+      --apkt-colors-accentSecondary010: rgba(199, 185, 148, 0.1);
+      --apkt-colors-accentSecondary020: rgba(199, 185, 148, 0.2);
+      --apkt-colors-accentSecondary030: rgba(199, 185, 148, 0.3);
+      --apkt-colors-accentSecondary040: rgba(199, 185, 148, 0.4);
+      --apkt-colors-accentSecondary050: rgba(199, 185, 148, 0.5);
+      --apkt-colors-accentSecondary060: rgba(199, 185, 148, 0.6);
+      --apkt-colors-accentSecondary070: rgba(199, 185, 148, 0.7);
+      --apkt-colors-accentSecondary080: rgba(199, 185, 148, 0.8);
+      --apkt-colors-accentSecondary090: rgba(199, 185, 148, 0.9);
+      --apkt-colors-accentSecondary100: rgba(199, 185, 148, 1.0);
+      --apkt-colors-productWalletKit: #FFB800;
+      --apkt-colors-productAppKit: #FF573B;
+      --apkt-colors-productCloud: #0988F0;
+      --apkt-colors-productDocumentation: #008847;
+      --apkt-colors-neutrals050: #F6F6F6;
+      --apkt-colors-neutrals100: #F3F3F3;
+      --apkt-colors-neutrals200: #E9E9E9;
+      --apkt-colors-neutrals300: #D0D0D0;
+      --apkt-colors-neutrals400: #BBB;
+      --apkt-colors-neutrals500: #9A9A9A;
+      --apkt-colors-neutrals600: #6C6C6C;
+      --apkt-colors-neutrals700: #4F4F4F;
+      --apkt-colors-neutrals800: #363636;
+      --apkt-colors-neutrals900: #2A2A2A;
+      --apkt-colors-neutrals1000: #252525;
+      --apkt-colors-semanticSuccess010: rgba(48, 164, 107, 0.1);
+      --apkt-colors-semanticSuccess020: rgba(48, 164, 107, 0.2);
+      --apkt-colors-semanticSuccess030: rgba(48, 164, 107, 0.3);
+      --apkt-colors-semanticSuccess040: rgba(48, 164, 107, 0.4);
+      --apkt-colors-semanticSuccess050: rgba(48, 164, 107, 0.5);
+      --apkt-colors-semanticSuccess060: rgba(48, 164, 107, 0.6);
+      --apkt-colors-semanticSuccess070: rgba(48, 164, 107, 0.7);
+      --apkt-colors-semanticSuccess080: rgba(48, 164, 107, 0.8);
+      --apkt-colors-semanticSuccess090: rgba(48, 164, 107, 0.9);
+      --apkt-colors-semanticSuccess100: rgba(48, 164, 107, 1.0);
+      --apkt-colors-semanticError010: rgba(223, 74, 52, 0.1);
+      --apkt-colors-semanticError020: rgba(223, 74, 52, 0.2);
+      --apkt-colors-semanticError030: rgba(223, 74, 52, 0.3);
+      --apkt-colors-semanticError040: rgba(223, 74, 52, 0.4);
+      --apkt-colors-semanticError050: rgba(223, 74, 52, 0.5);
+      --apkt-colors-semanticError060: rgba(223, 74, 52, 0.6);
+      --apkt-colors-semanticError070: rgba(223, 74, 52, 0.7);
+      --apkt-colors-semanticError080: rgba(223, 74, 52, 0.8);
+      --apkt-colors-semanticError090: rgba(223, 74, 52, 0.9);
+      --apkt-colors-semanticError100: rgba(223, 74, 52, 1.0);
+      --apkt-colors-semanticWarning010: rgba(243, 161, 63, 0.1);
+      --apkt-colors-semanticWarning020: rgba(243, 161, 63, 0.2);
+      --apkt-colors-semanticWarning030: rgba(243, 161, 63, 0.3);
+      --apkt-colors-semanticWarning040: rgba(243, 161, 63, 0.4);
+      --apkt-colors-semanticWarning050: rgba(243, 161, 63, 0.5);
+      --apkt-colors-semanticWarning060: rgba(243, 161, 63, 0.6);
+      --apkt-colors-semanticWarning070: rgba(243, 161, 63, 0.7);
+      --apkt-colors-semanticWarning080: rgba(243, 161, 63, 0.8);
+      --apkt-colors-semanticWarning090: rgba(243, 161, 63, 0.9);
+      --apkt-colors-semanticWarning100: rgba(243, 161, 63, 1.0);
+      --apkt-fontFamily-regular: KHTeka;
+      --apkt-fontFamily-mono: KHTekaMono;
+      --apkt-fontWeight-regular: 400;
+      --apkt-fontWeight-medium: 500;
+      --apkt-textSize-h1: 50px;
+      --apkt-textSize-h2: 44px;
+      --apkt-textSize-h3: 38px;
+      --apkt-textSize-h4: 32px;
+      --apkt-textSize-h5: 26px;
+      --apkt-textSize-h6: 20px;
+      --apkt-textSize-large: 16px;
+      --apkt-textSize-medium: 14px;
+      --apkt-textSize-small: 12px;
+      --apkt-typography-h1-regular-mono-lineHeight: 50px;
+      --apkt-typography-h1-regular-mono-letterSpacing: -3px;
+      --apkt-typography-h1-regular-lineHeight: 50px;
+      --apkt-typography-h1-regular-letterSpacing: -1px;
+      --apkt-typography-h1-medium-lineHeight: 50px;
+      --apkt-typography-h1-medium-letterSpacing: -0.84px;
+      --apkt-typography-h2-regular-mono-lineHeight: 44px;
+      --apkt-typography-h2-regular-mono-letterSpacing: -2.64px;
+      --apkt-typography-h2-regular-lineHeight: 44px;
+      --apkt-typography-h2-regular-letterSpacing: -0.88px;
+      --apkt-typography-h2-medium-lineHeight: 44px;
+      --apkt-typography-h2-medium-letterSpacing: -0.88px;
+      --apkt-typography-h3-regular-mono-lineHeight: 38px;
+      --apkt-typography-h3-regular-mono-letterSpacing: -2.28px;
+      --apkt-typography-h3-regular-lineHeight: 38px;
+      --apkt-typography-h3-regular-letterSpacing: -0.76px;
+      --apkt-typography-h3-medium-lineHeight: 38px;
+      --apkt-typography-h3-medium-letterSpacing: -0.76px;
+      --apkt-typography-h4-regular-mono-lineHeight: 32px;
+      --apkt-typography-h4-regular-mono-letterSpacing: -1.92px;
+      --apkt-typography-h4-regular-lineHeight: 32px;
+      --apkt-typography-h4-regular-letterSpacing: -0.32px;
+      --apkt-typography-h4-medium-lineHeight: 32px;
+      --apkt-typography-h4-medium-letterSpacing: -0.32px;
+      --apkt-typography-h5-regular-mono-lineHeight: 26px;
+      --apkt-typography-h5-regular-mono-letterSpacing: -1.56px;
+      --apkt-typography-h5-regular-lineHeight: 26px;
+      --apkt-typography-h5-regular-letterSpacing: -0.26px;
+      --apkt-typography-h5-medium-lineHeight: 26px;
+      --apkt-typography-h5-medium-letterSpacing: -0.26px;
+      --apkt-typography-h6-regular-mono-lineHeight: 20px;
+      --apkt-typography-h6-regular-mono-letterSpacing: -1.2px;
+      --apkt-typography-h6-regular-lineHeight: 20px;
+      --apkt-typography-h6-regular-letterSpacing: -0.6px;
+      --apkt-typography-h6-medium-lineHeight: 20px;
+      --apkt-typography-h6-medium-letterSpacing: -0.6px;
+      --apkt-typography-lg-regular-mono-lineHeight: 16px;
+      --apkt-typography-lg-regular-mono-letterSpacing: -0.96px;
+      --apkt-typography-lg-regular-lineHeight: 18px;
+      --apkt-typography-lg-regular-letterSpacing: -0.16px;
+      --apkt-typography-lg-medium-lineHeight: 18px;
+      --apkt-typography-lg-medium-letterSpacing: -0.16px;
+      --apkt-typography-md-regular-mono-lineHeight: 14px;
+      --apkt-typography-md-regular-mono-letterSpacing: -0.84px;
+      --apkt-typography-md-regular-lineHeight: 16px;
+      --apkt-typography-md-regular-letterSpacing: -0.14px;
+      --apkt-typography-md-medium-lineHeight: 16px;
+      --apkt-typography-md-medium-letterSpacing: -0.14px;
+      --apkt-typography-sm-regular-mono-lineHeight: 12px;
+      --apkt-typography-sm-regular-mono-letterSpacing: -0.72px;
+      --apkt-typography-sm-regular-lineHeight: 14px;
+      --apkt-typography-sm-regular-letterSpacing: -0.12px;
+      --apkt-typography-sm-medium-lineHeight: 14px;
+      --apkt-typography-sm-medium-letterSpacing: -0.12px;
+      --apkt-tokens-core-backgroundAccentPrimary: var(--apkt-tokens-core-backgroundAccentPrimary-base);
+      --apkt-tokens-core-backgroundAccentCertified: #C7B994;
+      --apkt-tokens-core-backgroundWalletKit: #FFB800;
+      --apkt-tokens-core-backgroundAppKit: #FF573B;
+      --apkt-tokens-core-backgroundCloud: #0988F0;
+      --apkt-tokens-core-backgroundDocumentation: #008847;
+      --apkt-tokens-core-backgroundSuccess: rgba(48, 164, 107, 0.20);
+      --apkt-tokens-core-backgroundError: rgba(223, 74, 52, 0.20);
+      --apkt-tokens-core-backgroundWarning: rgba(243, 161, 63, 0.20);
+      --apkt-tokens-core-textAccentPrimary: #0988F0;
+      --apkt-tokens-core-textAccentCertified: #C7B994;
+      --apkt-tokens-core-textWalletKit: #FFB800;
+      --apkt-tokens-core-textAppKit: #FF573B;
+      --apkt-tokens-core-textCloud: #0988F0;
+      --apkt-tokens-core-textDocumentation: #008847;
+      --apkt-tokens-core-textSuccess: #30A46B;
+      --apkt-tokens-core-textError: #DF4A34;
+      --apkt-tokens-core-textWarning: #F3A13F;
+      --apkt-tokens-core-borderAccentPrimary: #0988F0;
+      --apkt-tokens-core-borderSecondary: #C7B994;
+      --apkt-tokens-core-borderSuccess: #30A46B;
+      --apkt-tokens-core-borderError: #DF4A34;
+      --apkt-tokens-core-borderWarning: #F3A13F;
+      --apkt-tokens-core-foregroundAccent010: rgba(9, 136, 240, 0.1);
+      --apkt-tokens-core-foregroundAccent020: rgba(9, 136, 240, 0.2);
+      --apkt-tokens-core-foregroundAccent040: rgba(9, 136, 240, 0.4);
+      --apkt-tokens-core-foregroundAccent060: rgba(9, 136, 240, 0.6);
+      --apkt-tokens-core-foregroundSecondary020: rgba(199, 185, 148, 0.2);
+      --apkt-tokens-core-foregroundSecondary040: rgba(199, 185, 148, 0.4);
+      --apkt-tokens-core-foregroundSecondary060: rgba(199, 185, 148, 0.6);
+      --apkt-tokens-core-iconAccentPrimary: #0988F0;
+      --apkt-tokens-core-iconAccentCertified: #C7B994;
+      --apkt-tokens-core-iconSuccess: #30A46B;
+      --apkt-tokens-core-iconError: #DF4A34;
+      --apkt-tokens-core-iconWarning: #F3A13F;
+      --apkt-tokens-core-glass010: rgba(255, 255, 255, 0.1);
+      --apkt-tokens-core-zIndex: 0;
+      --apkt-tokens-theme-overlay: rgba(0, 0, 0, 0.50);
+      --apkt-tokens-theme-backgroundPrimary: var(--apkt-tokens-theme-backgroundPrimary-base);
+      --apkt-tokens-theme-backgroundInvert: #FFFFFF;
+      --apkt-tokens-theme-textPrimary: #FFFFFF;
+      --apkt-tokens-theme-textSecondary: #9A9A9A;
+      --apkt-tokens-theme-textTertiary: #BBBBBB;
+      --apkt-tokens-theme-textInvert: #202020;
+      --apkt-tokens-theme-borderPrimary: #2A2A2A;
+      --apkt-tokens-theme-borderPrimaryDark: #363636;
+      --apkt-tokens-theme-borderSecondary: #4F4F4F;
+      --apkt-tokens-theme-foregroundPrimary: #252525;
+      --apkt-tokens-theme-foregroundSecondary: #2A2A2A;
+      --apkt-tokens-theme-foregroundTertiary: #363636;
+      --apkt-tokens-theme-iconDefault: #9A9A9A;
+      --apkt-tokens-theme-iconInverse: #FFFFFF;
+      --apkt-borderRadius-1: 4px;
+      --apkt-borderRadius-2: 8px;
+      --apkt-borderRadius-3: 12px;
+      --apkt-borderRadius-4: 16px;
+      --apkt-borderRadius-5: 20px;
+      --apkt-borderRadius-6: 24px;
+      --apkt-borderRadius-8: 32px;
+      --apkt-borderRadius-10: 10px;
+      --apkt-borderRadius-16: 64px;
+      --apkt-borderRadius-20: 80px;
+      --apkt-borderRadius-32: 128px;
+      --apkt-borderRadius-64: 256px;
+      --apkt-borderRadius-128: 512px;
+      --apkt-borderRadius-round: 9999px;
+      --apkt-spacing-0: 0px;
+      --apkt-spacing-1: 4px;
+      --apkt-spacing-2: 8px;
+      --apkt-spacing-3: 12px;
+      --apkt-spacing-4: 16px;
+      --apkt-spacing-5: 20px;
+      --apkt-spacing-6: 24px;
+      --apkt-spacing-7: 28px;
+      --apkt-spacing-8: 32px;
+      --apkt-spacing-9: 36px;
+      --apkt-spacing-10: 40px;
+      --apkt-spacing-12: 48px;
+      --apkt-spacing-14: 56px;
+      --apkt-spacing-16: 64px;
+      --apkt-spacing-20: 80px;
+      --apkt-spacing-32: 128px;
+      --apkt-spacing-64: 256px;
+      --apkt-spacing-01: 2px;
+      --apkt-durations-xl: 400ms;
+      --apkt-durations-lg: 200ms;
+      --apkt-durations-md: 125ms;
+      --apkt-durations-sm: 75ms;
+      --apkt-easings-ease-out-power-2: cubic-bezier(0.23, 0.09, 0.08, 1.13);
+      --apkt-easings-ease-out-power-1: cubic-bezier(0.12, 0.04, 0.2, 1.06);
+      --apkt-easings-ease-in-power-2: cubic-bezier(0.92, -0.13, 0.77, 0.91);
+      --apkt-easings-ease-in-power-1: cubic-bezier(0.88, -0.06, 0.8, 0.96);
+      --apkt-easings-ease-inout-power-2: cubic-bezier(0.77, 0.09, 0.23, 1.13);
+      --apkt-easings-ease-inout-power-1: cubic-bezier(0.88, 0.04, 0.12, 1.06);
+      --apkt-tokens-theme-backgroundPrimary-base: #202020;
+      --apkt-tokens-core-backgroundAccentPrimary-base: #0988F0;
+      --w3m-font-family: KHTeka;
+      --w3m-accent: #0988F0;
+      --w3m-color-mix: #000;
+      --w3m-color-mix-strength: 0%;
+      --w3m-font-size-master: 10px;
+      --w3m-border-radius-master: 4px;
+    }
+  </style>
+  <link rel="shortcut icon" href="favicon-1.ico">
+  <script
+    data-scrapbook-elem="custom-elements-loader">(function (names) { if (!customElements) { return; } for (const name of names) { customElements.define(name, class CustomElement extends HTMLElement { }); } })(["w3m-modal"])</script>
+</head>
+
+<body style="padding-bottom: calc(78px + env(safe-area-inset-bottom));">
+  <!-- Meta Pixel noscript MUST be inside body -->
+  <noscript>
+    <img height="1" width="1" style="display: none" src="tr.txt" alt="">
+  </noscript>
+
+  <div id="root">
+    <div class="min-h-screen">
+      <div class="fixed bottom-0 left-0 right-0 z-[60]">
+        <div
+          class="backdrop-blur-xl bg-gradient-to-r from-[#0b0f1a]/95 via-[#12182a]/95 to-[#0b0f1a]/95 border-t border-white/10">
+          <div class="mx-auto max-w-[1200px] px-3 pt-2 pb-[calc(env(safe-area-inset-bottom)+10px)]">
+            <div
+              class="text-center text-[12px] font-semibold text-white leading-tight whitespace-nowrap overflow-hidden text-ellipsis">
+              Limited Allocation: Get 50% more $SEC with code <span class="font-bold text-gradient">SEC50</span></div>
+            <div class="my-2 h-px bg-white/10"></div>
+            <div class="flex items-center justify-center gap-4">
+              <div
+                class="text-center text-[12px] font-medium text-white/80 tabular-nums whitespace-nowrap overflow-hidden text-ellipsis">
+                00 Day : 00 Hours : 00 Minutes : 00 Seconds</div>
+
+              <a href="#" rel="noopener noreferrer">
+                <button type="button" class="
+                  h-8 px-4
+                  inline-flex items-center justify-center
+                  rounded-md
+                  bg-gradient-to-r from-[#6f6cff] to-[#4fa3ff]
+                  text-white text-[11px] font-extrabold uppercase tracking-wide
+                  shadow-md shadow-blue-500/30
+                  border border-white/10
+                  hover:brightness-110
+                  active:scale-[0.97]
+                  transition-all duration-150
+                  whitespace-nowrap
+                ">BUY $SEC</button></a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="app-bg min-h-screen relative overflow-hidden">
+        <div class="relative z-10 min-h-screen flex flex-col">
+          <header class="w-full sticky top-0 z-50">
+            <div class="h-[2px] bg-gradient-to-r from-transparent via-purple-500 to-transparent"></div>
+            <div class="backdrop-blur-xl bg-[#0a0d14]/90 border-b border-white/5">
+              <div class="w-full max-w-7xl mx-auto px-4 py-3 lg:px-8">
+                <div class="flex items-center justify-between"><a href="#" class="flex items-center gap-4 group"><a
+                      href="#" rel="noopener noreferrer" class="flex items-center gap-3 h-10"
+                      aria-label="Secury Wallet Official Website"><img src="sec.svg" alt="Secury Wallet Logo"
+                        class="w-10 h-10 lg:w-12 lg:h-12"><span class="text-xl lg:text-2xl font-bold text-white">Secury
+                        Wallet</span></a>
+                    <div
+                      class="hidden sm:flex items-center gap-2 px-3 py-1.5 rounded-full bg-gradient-to-r from-green-500/20 to-emerald-500/20 border border-green-500/30">
+                      <span class="relative flex h-2 w-2"><span
+                          class="animate-ping absolute inline-flex h-full w-full rounded-full bg-green-400 opacity-75"></span><span
+                          class="relative inline-flex rounded-full h-2 w-2 bg-green-500"></span></span><span
+                        class="text-xs font-medium text-green-400">Presale Live</span>
+                    </div>
+                  </a>
+                  <div class="hidden lg:flex items-center gap-8">
+                    <nav class="flex items-center gap-6"><a href="#" rel="noopener noreferrer"
+                        class="flex items-center gap-2 text-sm text-white/60 hover:text-white transition-colors group"><svg
+                          xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                          stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                          class="lucide lucide-file-text w-4 h-4" aria-hidden="true">
+                          <path
+                            d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z">
+                          </path>
+                          <path d="M14 2v5a1 1 0 0 0 1 1h5"></path>
+                          <path d="M10 9H8"></path>
+                          <path d="M16 13H8"></path>
+                          <path d="M16 17H8"></path>
+                        </svg><span>Whitepaper</span><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"
+                          viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                          stroke-linejoin="round"
+                          class="lucide lucide-external-link w-3 h-3 opacity-0 group-hover:opacity-100 transition-opacity"
+                          aria-hidden="true">
+                          <path d="M15 3h6v6"></path>
+                          <path d="M10 14 21 3"></path>
+                          <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                        </svg></a><a href="#" rel="noopener noreferrer"
+                        class="flex items-center gap-2 text-sm text-white/60 hover:text-white transition-colors group"><svg
+                          xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                          stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                          class="lucide lucide-trophy w-4 h-4" aria-hidden="true">
+                          <path d="M10 14.66v1.626a2 2 0 0 1-.976 1.696A5 5 0 0 0 7 21.978"></path>
+                          <path d="M14 14.66v1.626a2 2 0 0 0 .976 1.696A5 5 0 0 1 17 21.978"></path>
+                          <path d="M18 9h1.5a1 1 0 0 0 0-5H18"></path>
+                          <path d="M4 22h16"></path>
+                          <path d="M6 9a6 6 0 0 0 12 0V3a1 1 0 0 0-1-1H7a1 1 0 0 0-1 1z"></path>
+                          <path d="M6 9H4.5a1 1 0 0 1 0-5H6"></path>
+                        </svg><span>Win $750k</span><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"
+                          viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                          stroke-linejoin="round"
+                          class="lucide lucide-external-link w-3 h-3 opacity-0 group-hover:opacity-100 transition-opacity"
+                          aria-hidden="true">
+                          <path d="M15 3h6v6"></path>
+                          <path d="M10 14 21 3"></path>
+                          <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                        </svg></a></nav>
+                    <div class="h-6 w-px bg-white/10"></div>
+                    <div class="flex items-center gap-3"><a href="https://twitter.com/securywallet"
+                        rel="noopener noreferrer"
+                        class="w-9 h-9 rounded-lg bg-white/5 hover:bg-white/10 border border-white/10 hover:border-white/20 flex items-center justify-center transition-all hover:scale-105"
+                        title="Twitter"><svg class="w-4 h-4 text-white/60 hover:text-white" viewBox="0 0 24 24"
+                          fill="currentColor">
+                          <path
+                            d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z">
+                          </path>
+                        </svg></a><a href="https://t.me/securywallet_en" rel="noopener noreferrer"
+                        class="w-9 h-9 rounded-lg bg-white/5 hover:bg-white/10 border border-white/10 hover:border-white/20 flex items-center justify-center transition-all hover:scale-105"
+                        title="Telegram"><svg class="w-4 h-4 text-white/60 hover:text-white" viewBox="0 0 24 24"
+                          fill="currentColor">
+                          <path
+                            d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z">
+                          </path>
+                        </svg></a></div>
+                  </div><button class="lg:hidden p-2 rounded-lg hover:bg-white/10 transition-colors" type="button"><svg
+                      xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                      stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                      class="lucide lucide-menu w-6 h-6 text-white" aria-hidden="true">
+                      <path d="M4 5h16"></path>
+                      <path d="M4 12h16"></path>
+                      <path d="M4 19h16"></path>
+                    </svg></button>
+                </div>
+              </div>
+            </div>
+          </header>
+          <main class="flex-1 py-8 lg:py-12 px-4">
+            <div class="w-full max-w-7xl mx-auto">
+              <div class="grid grid-cols-1 lg:grid-cols-[1fr_420px] gap-8 lg:gap-14 items-center">
+                <aside class="hidden lg:flex flex-col w-full">
+                  <div class="mb-8">
+                    <h1 class="text-6xl xl:text-7xl font-bold text-white leading-[1.05] tracking-tight mb-5"><span
+                        class="block text-gradient">Secury Wallet</span>Presale</h1>
+                    <p class="text-2xl xl:text-3xl text-white/60 leading-snug">Buy <span
+                        class="text-gradient">$SEC</span> at the presale price and start staking immediately with
+                      rewards up to 100% APY</p>
+                  </div>
+                  <div class="flex flex-wrap gap-2 mb-8">
+                    <div
+                      class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white/5 border border-white/10 text-white/80">
+                      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                        class="lucide lucide-shield w-4 h-4 text-cyan-400" aria-hidden="true">
+                        <path
+                          d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z">
+                        </path>
+                      </svg><span class="text-sm font-medium">Non-Custodial</span>
+                    </div>
+                    <div
+                      class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white/5 border border-white/10 text-white/80">
+                      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                        class="lucide lucide-link w-4 h-4 text-cyan-400" aria-hidden="true">
+                        <path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path>
+                        <path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path>
+                      </svg><span class="text-sm font-medium">64+ Chains</span>
+                    </div>
+                    <div
+                      class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white/5 border border-white/10 text-white/80">
+                      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                        class="lucide lucide-coins w-4 h-4 text-cyan-400" aria-hidden="true">
+                        <circle cx="8" cy="8" r="6"></circle>
+                        <path d="M18.09 10.37A6 6 0 1 1 10.34 18"></path>
+                        <path d="M7 6h1v4"></path>
+                        <path d="m16.71 13.88.7.71-2.82 2.82"></path>
+                      </svg><span class="text-sm font-medium">100% APR</span>
+                    </div>
+                    <div
+                      class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white/5 border border-white/10 text-white/80">
+                      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                        class="lucide lucide-lock w-4 h-4 text-cyan-400" aria-hidden="true">
+                        <rect width="18" height="11" x="3" y="11" rx="2" ry="2"></rect>
+                        <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
+                      </svg><span class="text-sm font-medium">Audited</span>
+                    </div>
+                  </div>
+                  <div class="
+        flex items-center gap-2
+        hidden md:flex mb-4
+        md:gap-3
+      "><span class="
+          text-[11px] md:text-[14px]
+          font-extrabold
+          text-white/90
+          tracking-wide
+          whitespace-nowrap
+        ">TRUST AND SAFETY AUDITS</span><a
+                      href="#"
+                      rel="noopener noreferrer" class="
+          inline-flex items-center
+          rounded-lg md:rounded-xl
+          bg-white/25
+          px-2 py-1 md:px-3 md:py-2
+          transition-all
+          hover:bg-white/40
+          hover:shadow-[0_6px_18px_rgba(255,255,255,0.35)]
+        "><img src="Untitled-design-2025-12-06T021327.957.png" alt="Coinsult Audit" class="
+            h-4 md:h-6
+            w-auto
+            block
+          " draggable="false"></a><a
+                      href="#"
+                      rel="noopener noreferrer" class="
+          inline-flex items-center
+          rounded-lg md:rounded-xl
+          bg-white/25
+          px-2 py-1 md:px-3 md:py-2
+          transition-all
+          hover:bg-white/40
+          hover:shadow-[0_6px_18px_rgba(255,255,255,0.35)]
+        "><img src="spywolf.png" alt="SpyWolf Audit" class="
+            h-4 md:h-6
+            w-auto
+            block
+          " draggable="false"></a></div>
+
+                  <div
+                    class="rounded-2xl border border-purple-500/20 bg-gradient-to-r from-purple-500/10 via-purple-500/5 to-transparent p-5">
+                    <div class="flex items-center gap-4">
+                      <div
+                        class="flex-shrink-0 w-12 h-12 rounded-xl bg-gradient-to-br from-purple-500/30 to-cyan-500/30 flex items-center justify-center">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                          stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                          class="lucide lucide-smartphone w-6 h-6 text-white" aria-hidden="true">
+                          <rect width="14" height="20" x="5" y="2" rx="2" ry="2"></rect>
+                          <path d="M12 18h.01"></path>
+                        </svg>
+                      </div>
+                      <div class="flex-1 min-w-0">
+                        <p class="text-sm lg:text-base text-white/80 leading-relaxed"><span
+                            class="text-white font-semibold">Secury Wallet</span> is the First Multichain Crypto Wallet
+                          with <span class="text-cyan-400 font-medium">Chat to Pay</span>, advanced security,
+                          lightning-fast transactions, and powerful DeFi tools.</p>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="flex items-center gap-6 mt-6 text-white/40">
+                    <div class="flex items-center gap-2"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"
+                        viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                        stroke-linejoin="round" class="lucide lucide-flame w-4 h-4 text-orange-400/70"
+                        aria-hidden="true">
+                        <path
+                          d="M12 3q1 4 4 6.5t3 5.5a1 1 0 0 1-14 0 5 5 0 0 1 1-3 1 1 0 0 0 5 0c0-2-1.5-3-1.5-5q0-2 2.5-4">
+                        </path>
+                      </svg><span class="text-sm">Early Stage</span></div>
+                    <div class="flex items-center gap-2"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"
+                        viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                        stroke-linejoin="round" class="lucide lucide-circle-check w-4 h-4 text-green-400/70"
+                        aria-hidden="true">
+                        <circle cx="12" cy="12" r="10"></circle>
+                        <path d="m9 12 2 2 4-4"></path>
+                      </svg><span class="text-sm">Audited</span></div>
+                    <div class="flex items-center gap-2"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"
+                        viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                        stroke-linejoin="round" class="lucide lucide-zap w-4 h-4 text-yellow-400/70" aria-hidden="true">
+                        <path
+                          d="M4 14a1 1 0 0 1-.78-1.63l9.9-10.2a.5.5 0 0 1 .86.46l-1.92 6.02A1 1 0 0 0 13 10h7a1 1 0 0 1 .78 1.63l-9.9 10.2a.5.5 0 0 1-.86-.46l1.92-6.02A1 1 0 0 0 11 14z">
+                        </path>
+                      </svg><span class="text-sm">Utility Live</span></div>
+                  </div>
+                </aside>
+                <div class="flex justify-center ">
+                  <div class="w-full max-w-md">
+                    <div class="lg:hidden mb-8">
+                      <div class="flex items-center gap-3 mb-4">
+                        <div>
+                          <div class="flex items-center gap-2"><span class="relative flex h-2 w-2"><span
+                                class="animate-ping absolute inline-flex h-full w-full rounded-full bg-green-400 opacity-75"></span><span
+                                class="relative inline-flex rounded-full h-2 w-2 bg-green-500"></span></span><span
+                              class="text-xs text-green-400">Presale Live</span></div>
+                        </div>
+                      </div>
+                      <h2 class="text-2xl font-bold text-white leading-tight mb-3"><span class="text-gradient">Secury
+                          Wallet</span> Presale</h2>
+                      <p class="text-sm text-white/60 mb-6">Buy <span class="text-gradient">$SEC</span> at the presale
+                        price and start staking immediately with rewards up to 100% APYstaking with rewards up to 100%
+                        APY</p>
+                      <div class="
+        flex items-center gap-2
+        mt-4
+        md:gap-3
+      "><span class="
+          text-[11px] md:text-[14px]
+          font-extrabold
+          text-white/90
+          tracking-wide
+          whitespace-nowrap
+        ">TRUST AND SAFETY AUDITS</span><a
+                          href="#"
+                          rel="noopener noreferrer" class="
+          inline-flex items-center
+          rounded-lg md:rounded-xl
+          bg-white/25
+          px-2 py-1 md:px-3 md:py-2
+          transition-all
+          hover:bg-white/40
+          hover:shadow-[0_6px_18px_rgba(255,255,255,0.35)]
+        "><img src="Untitled-design-2025-12-06T021327.957.png" alt="Coinsult Audit" class="
+            h-4 md:h-6
+            w-auto
+            block
+          " draggable="false"></a><a href="#" rel="noopener noreferrer" class="
+          inline-flex items-center
+          rounded-lg md:rounded-xl
+          bg-white/25
+          px-2 py-1 md:px-3 md:py-2
+          transition-all
+          hover:bg-white/40
+          hover:shadow-[0_6px_18px_rgba(255,255,255,0.35)]
+        "><img src="spywolf.png" alt="SpyWolf Audit" class="
+            h-4 md:h-6
+            w-auto
+            block
+          " draggable="false"></a></div>
+                    </div>
+                    <div id="buy">
+                      <div class="w-full overflow-hidden rounded-2xl border border-white/10">
+                        <div class="pt-3 pb-2">
+                          <div class="
+            mx-4
+            flex items-center justify-center
+            gap-3
+            px-4 py-3
+            rounded-2xl
+            bg-gradient-to-r from-purple-500/35 via-cyan-500/20 to-cyan-500/35
+            backdrop-blur
+          ">
+                            <div class="font-extrabold text-[13px] tracking-wide text-white/95 whitespace-nowrap">BUY
+                              WITH</div>
+                            <div class="flex items-center gap-3"><img onclick="openWalletModal()" src="eth.webp"
+                                alt="ETH" title="ETH" class=" w-[26px] h-[26px]
+                  opacity-95
+                  transition-all duration-180 ease-out
+                  [filter:saturate(1.05)_contrast(1.05)]
+                  hover:opacity-100
+                  hover:scale-[1.18]
+                  hover:-translate-y-[2px]
+                  hover:drop-shadow-[0_8px_18px_rgba(0,0,0,0.55)]
+                  hover:shadow-[0_0_0_1px_rgba(255,255,255,0.18)]
+                  rounded-full
+                " loading="lazy" decoding="async">
+
+                              <img src="bnb-bnb-logo.png" alt="BNB" title="BNB" class="
+                  w-[26px] h-[26px]
+                  opacity-95
+                  transition-all duration-180 ease-out
+                  [filter:saturate(1.05)_contrast(1.05)]
+                  hover:opacity-100
+                  hover:scale-[1.18]
+                  hover:-translate-y-[2px]
+                  hover:drop-shadow-[0_8px_18px_rgba(0,0,0,0.55)]
+                  hover:shadow-[0_0_0_1px_rgba(255,255,255,0.18)]
+                  rounded-full
+                " loading="lazy" decoding="async"><img onclick="openWalletModal()" src="arbitrum-arb-logo.png"
+                                alt="ARB" title="ARB" class="
+                  w-[26px] h-[26px]
+                  opacity-95
+                  transition-all duration-180 ease-out
+                  [filter:saturate(1.05)_contrast(1.05)]
+                  hover:opacity-100
+                  hover:scale-[1.18]
+                  hover:-translate-y-[2px]
+                  hover:drop-shadow-[0_8px_18px_rgba(0,0,0,0.55)]
+                  hover:shadow-[0_0_0_1px_rgba(255,255,255,0.18)]
+                  rounded-full
+                " loading="lazy" decoding="async"><img onclick="openWalletModal()" src="polygon.png" alt="POL"
+                                title="POL" class="
+                  w-[26px] h-[26px]
+                  opacity-95
+                  transition-all duration-180 ease-out
+                  [filter:saturate(1.05)_contrast(1.05)]
+                  hover:opacity-100
+                  hover:scale-[1.18]
+                  hover:-translate-y-[2px]
+                  hover:drop-shadow-[0_8px_18px_rgba(0,0,0,0.55)]
+                  hover:shadow-[0_0_0_1px_rgba(255,255,255,0.18)]
+                  rounded-full
+                " loading="lazy" decoding="async"><img onclick="openWalletModal()" src="sol-black.webp" alt="SOL"
+                                title="SOL" class="
+                  w-[26px] h-[26px]
+                  opacity-95
+                  transition-all duration-180 ease-out
+                  [filter:saturate(1.05)_contrast(1.05)]
+                  hover:opacity-100
+                  hover:scale-[1.18]
+                  hover:-translate-y-[2px]
+                  hover:drop-shadow-[0_8px_18px_rgba(0,0,0,0.55)]
+                  hover:shadow-[0_0_0_1px_rgba(255,255,255,0.18)]
+                  rounded-full
+                " loading="lazy" decoding="async"><img onclick="openWalletModal()" src="usdt-1.png" alt="USDT"
+                                title="USDT" class="
+                  w-[26px] h-[26px]
+                  opacity-95
+                  transition-all duration-180 ease-out
+                  [filter:saturate(1.05)_contrast(1.05)]
+                  hover:opacity-100
+                  hover:scale-[1.18]
+                  hover:-translate-y-[2px]
+                  hover:drop-shadow-[0_8px_18px_rgba(0,0,0,0.55)]
+                  hover:shadow-[0_0_0_1px_rgba(255,255,255,0.18)]
+                  rounded-full
+                " loading="lazy" decoding="async"><img onclick="openWalletModal()" src="usdc-2.png" alt="USDC"
+                                title="USDC" class="
+                  w-[26px] h-[26px]
+                  opacity-95
+                  transition-all duration-180 ease-out
+                  [filter:saturate(1.05)_contrast(1.05)]
+                  hover:opacity-100
+                  hover:scale-[1.18]
+                  hover:-translate-y-[2px]
+                  hover:drop-shadow-[0_8px_18px_rgba(0,0,0,0.55)]
+                  hover:shadow-[0_0_0_1px_rgba(255,255,255,0.18)]
+                  rounded-full
+                " loading="lazy" decoding="async">
+                            </div>
+                          </div>
+                        </div>
+                        <div
+                          class="border-white/10 bg-[#0c1018] backdrop-blur-xl shadow-2xl w-full overflow-hidden relative rounded-none border-0">
+                          <div
+                            class="absolute inset-0 bg-gradient-to-br from-purple-500/20 via-transparent to-cyan-500/20 pointer-events-none">
+                          </div>
+                          <div class="p-0 relative">
+                            <div dir="ltr" data-orientation="horizontal" class="w-full">
+                              <div class="p-4 pb-0">
+                                <div role="tablist" aria-orientation="horizontal"
+                                  class="h-12 items-center justify-center rounded-xl bg-white/5 p-1 text-muted-foreground border border-white/10 w-full grid grid-cols-3"
+                                  tabindex="0" data-orientation="horizontal" style="outline: none;"><button
+                                    type="button" role="tab" aria-selected="true" aria-controls="radix-:r0:-content-buy"
+                                    data-state="active" id="radix-:r0:-trigger-buy"
+                                    class="inline-flex items-center justify-center whitespace-nowrap rounded-lg px-4 py-2 text-sm font-medium ring-offset-background transition-all focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 data-[state=active]:bg-gradient-to-r data-[state=active]:from-purple-500/20 data-[state=active]:to-cyan-500/20 data-[state=active]:text-white data-[state=active]:shadow-sm data-[state=active]:border data-[state=active]:border-white/20 gap-1.5"
+                                    tabindex="-1" data-orientation="horizontal" data-radix-collection-item=""><svg
+                                      xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                                      fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                      stroke-linejoin="round" class="lucide lucide-wallet w-4 h-4" aria-hidden="true">
+                                      <path
+                                        d="M19 7V4a1 1 0 0 0-1-1H5a2 2 0 0 0 0 4h15a1 1 0 0 1 1 1v4h-3a2 2 0 0 0 0 4h3a1 1 0 0 0 1-1v-2a1 1 0 0 0-1-1">
+                                      </path>
+                                      <path d="M3 5v14a2 2 0 0 0 2 2h15a1 1 0 0 0 1-1v-4"></path>
+                                    </svg><span class="inline text-xs sm:text-sm leading-none">Buy</span></button>
+
+                                  <a href="#" button type="button" role="tab" aria-selected="false"
+                                    aria-controls="radix-:r0:-content-staking" data-state="inactive"
+                                    id="radix-:r0:-trigger-staking"
+                                    class="inline-flex items-center justify-center whitespace-nowrap rounded-lg px-4 py-2 text-sm font-medium ring-offset-background transition-all focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 data-[state=active]:bg-gradient-to-r data-[state=active]:from-purple-500/20 data-[state=active]:to-cyan-500/20 data-[state=active]:text-white data-[state=active]:shadow-sm data-[state=active]:border data-[state=active]:border-white/20 gap-1.5"
+                                    tabindex="-1" data-orientation="horizontal" data-radix-collection-item=""><svg
+                                      xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                                      fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                      stroke-linejoin="round" class="lucide lucide-sparkles w-4 h-4" aria-hidden="true">
+                                      <path
+                                        d="M11.017 2.814a1 1 0 0 1 1.966 0l1.051 5.558a2 2 0 0 0 1.594 1.594l5.558 1.051a1 1 0 0 1 0 1.966l-5.558 1.051a2 2 0 0 0-1.594 1.594l-1.051 5.558a1 1 0 0 1-1.966 0l-1.051-5.558a2 2 0 0 0-1.594-1.594l-5.558-1.051a1 1 0 0 1 0-1.966l5.558-1.051a2 2 0 0 0 1.594-1.594z">
+                                      </path>
+                                      <path d="M20 2v4"></path>
+                                      <path d="M22 4h-4"></path>
+                                      <circle cx="4" cy="20" r="2"></circle>
+                                    </svg>
+
+                                    <span class="inline text-xs sm:text-sm leading-none">Stake</span>
+                                  </a>
+                                  </button>
+
+                                  <a href="#" onclick="openWalletModal()" button type="button" role="tab"
+                                    aria-selected="false" aria-controls="radix-:r0:-content-referrals"
+                                    data-state="inactive" id="radix-:r0:-trigger-referrals"
+                                    class="inline-flex items-center justify-center whitespace-nowrap rounded-lg px-4 py-2 text-sm font-medium ring-offset-background transition-all focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 data-[state=active]:bg-gradient-to-r data-[state=active]:from-purple-500/20 data-[state=active]:to-cyan-500/20 data-[state=active]:text-white data-[state=active]:shadow-sm data-[state=active]:border data-[state=active]:border-white/20 gap-1.5"
+                                    tabindex="-1" data-orientation="horizontal" data-radix-collection-item=""><svg
+                                      xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                                      fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                      stroke-linejoin="round" class="lucide lucide-users w-4 h-4" aria-hidden="true">
+                                      <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"></path>
+                                      <path d="M16 3.128a4 4 0 0 1 0 7.744"></path>
+                                      <path d="M22 21v-2a4 4 0 0 0-3-3.87"></path>
+                                      <circle cx="9" cy="7" r="4"></circle>
+                                    </svg><span class="inline text-xs sm:text-sm leading-none"
+                                      onclick="openWalletModal()">Refer</span></a></button>
+                                </div>
+                              </div>
+                              <div data-state="active" data-orientation="horizontal" role="tabpanel"
+                                aria-labelledby="radix-:r0:-trigger-buy" id="radix-:r0:-content-buy" tabindex="0"
+                                class="ring-offset-background focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 mt-0"
+                                style="animation-duration: 0s;">
+                                <div class="p-4 space-y-4">
+                                  <div class="flex items-center justify-between">
+                                    <div class="flex items-center gap-2"><svg xmlns="http://www.w3.org/2000/svg"
+                                        width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                        stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                                        class="lucide lucide-flame w-4 h-4 text-orange-400" aria-hidden="true">
+                                        <path
+                                          d="M12 3q1 4 4 6.5t3 5.5a1 1 0 0 1-14 0 5 5 0 0 1 1-3 1 1 0 0 0 5 0c0-2-1.5-3-1.5-5q0-2 2.5-4">
+                                        </path>
+                                      </svg>
+                                      <!-- <span class="text-sm font-medium text-white">Stage 3</span> -->
+                                      <div
+                                        class="inline-flex items-center rounded-full border px-2.5 py-0.5 font-semibold transition-colors focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2 bg-orange-500/20 text-orange-400 border-orange-500/30 text-xs">
+                                        Next Price: $0.0166</div>
+                                    </div>
+                                    <div class="flex items-center gap-1.5 text-xs text-white/70"><svg
+                                        xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                        stroke-linejoin="round" class="lucide lucide-zap w-3.5 h-3.5 text-cyan-400"
+                                        aria-hidden="true">
+                                        <path
+                                          d="M4 14a1 1 0 0 1-.78-1.63l9.9-10.2a.5.5 0 0 1 .86.46l-1.92 6.02A1 1 0 0 0 13 10h7a1 1 0 0 1 .78 1.63l-9.9 10.2a.5.5 0 0 1-.86-.46l1.92-6.02A1 1 0 0 0 11 14z">
+                                        </path>
+                                      </svg><span>1 SEC = <strong class="text-white">$0.0151</strong></span></div>
+                                  </div>
+                                  <div class="flex items-center gap-3 p-3 rounded-lg bg-white/5 border border-white/10">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                                      fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                      stroke-linejoin="round"
+                                      class="lucide lucide-clock w-4 h-4 text-purple-400 flex-shrink-0"
+                                      aria-hidden="true">
+                                      <path d="M12 6v6l4 2"></path>
+                                      <circle cx="12" cy="12" r="10"></circle>
+                                    </svg>
+                                    <div class="flex items-center gap-2 text-sm"><span class="text-white/50">Price
+                                        Increase In:</span>
+                                      <div class="flex items-center gap-1 font-mono"><span
+                                          class="bg-white/10 px-1.5 py-0.5 rounded text-white">00d</span><span
+                                          class="bg-white/10 px-1.5 py-0.5 rounded text-white">00h</span><span
+                                          class="bg-white/10 px-1.5 py-0.5 rounded text-white">00m</span><span
+                                          class="bg-white/10 px-1.5 py-0.5 rounded text-white">00s</span></div>
+                                    </div>
+                                  </div>
+                                  <div class="space-y-2">
+                                    <div aria-valuemax="100" aria-valuemin="0" role="progressbar"
+                                      data-state="indeterminate" data-max="100"
+                                      class="relative w-full overflow-hidden rounded-full bg-white/10 h-3">
+                                      <div data-state="indeterminate" data-max="100"
+                                        class="h-full w-full flex-1 bg-gradient-to-r from-purple-500 to-cyan-500 transition-all duration-500 ease-out relative"
+                                        style="transform: translateX(-8.16%);">
+                                        <div
+                                          class="absolute inset-0 bg-gradient-to-r from-transparent via-white/30 to-transparent animate-shimmer">
+                                        </div>
+                                      </div>
+                                    </div>
+                                    <div class="flex items-center justify-between text-xs text-white/50"><span style="filter: blur(8px);"
+                                      67,504,071.443 sold> <span class="text-white font-medium">91.8%</span>
+                                    </div>
+                                  </div>
+                                  <div
+                                    class="flex items-center justify-between p-3 rounded-lg bg-gradient-to-r from-emerald-500/10 to-cyan-500/10 border border-emerald-500/20">
+                                    <div class="flex items-center gap-2 text-sm text-white/70"><svg
+                                        xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                        stroke-linejoin="round"
+                                        class="lucide lucide-dollar-sign w-4 h-4 text-emerald-400" aria-hidden="true">
+                                        <line x1="12" x2="12" y1="2" y2="22"></line>
+                                        <path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path>
+                                      </svg><span>Total Raised</span></div><span style="filter: blur(8px);"
+                                      class="text-lg font-bold text-gradient">$1,019,311</span>
+                                  </div>
+                                  <form class="space-y-4">
+                                    <div class="grid grid-cols-2 gap-2"><button type="button" role="combobox"
+                                        aria-controls="radix-:r4:" aria-expanded="false" aria-autocomplete="none"
+                                        dir="ltr" data-state="closed"
+                                        class="flex h-11 items-center justify-between rounded-lg border px-4 py-2 text-sm text-white placeholder:text-white/40 focus:outline-none focus:ring-2 focus:ring-purple-500/50 focus:border-purple-500/50 disabled:cursor-not-allowed disabled:opacity-50 [&amp;&gt;span]:line-clamp-1 w-auto min-w-[140px] gap-2 bg-white/5 border-white/10 hover:bg-white/10 transition-colors"><span
+                                          style="pointer-events: none;">
+                                          <div class="flex items-center gap-2"><img src="eth-1.svg" alt="Ethereum"
+                                              class="w-5 h-5 rounded-full"><span>Ethereum</span></div>
+                                        </span><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"
+                                          viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                          stroke-linecap="round" stroke-linejoin="round"
+                                          class="lucide lucide-chevron-down h-4 w-4 opacity-50" aria-hidden="true">
+                                          <path d="m6 9 6 6 6-6"></path>
+                                        </svg></button>
+
+                                      <select aria-hidden="true" tabindex="-1"
+                                        style="position: absolute; border: 0px; width: 1px; height: 1px; padding: 0px; margin: -1px; overflow: hidden; clip: rect(0px, 0px, 0px, 0px); white-space: nowrap; overflow-wrap: normal;">
+                                        <option value="1" selected="" onclick="openWalletModal()">Ethereum</option>
+                                        <option value="56">BSC</option>
+                                        <option value="42161">Arbitrum</option>
+                                        <option value="137">Polygon</option>
+                                        <option value="solana">Solana</option>
+                                      </select>
+
+                                      <button type="button" role="combobox" aria-controls="radix-:r5:"
+                                        aria-expanded="false" aria-autocomplete="none" dir="ltr" data-state="closed"
+                                        class="flex h-11 items-center justify-between rounded-lg border px-4 py-2 text-sm text-white placeholder:text-white/40 focus:outline-none focus:ring-2 focus:ring-purple-500/50 focus:border-purple-500/50 disabled:cursor-not-allowed disabled:opacity-50 [&amp;&gt;span]:line-clamp-1 w-full gap-2 bg-white/5 border-white/10 hover:bg-white/10 transition-colors">
+                                        <div class="flex items-center gap-2">
+                                          <img src="eth.svg" alt="ETH" class="w-5 h-5 rounded-full"
+                                            onclick="openWalletModal()">
+                                          <span class="text-sm" onclick="openWalletModal()">ETH</span>
+                                        </div><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"
+                                          viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                          stroke-linecap="round" stroke-linejoin="round"
+                                          class="lucide lucide-chevron-down h-4 w-4 opacity-50" aria-hidden="true">
+                                          <path d="m6 9 6 6 6-6"></path>
+                                        </svg>
+                                      </button>
+
+                                      <select aria-hidden="true" tabindex="-1"
+                                        style="position: absolute; border: 0px; width: 1px; height: 1px; padding: 0px; margin: -1px; overflow: hidden; clip: rect(0px, 0px, 0px, 0px); white-space: nowrap; overflow-wrap: normal;">
+                                        <option value="ETH" selected="">ETHEthereum</option>
+                                        <option value="USDT">USDTTether USD</option>
+                                        <option value="USDC">USDCUSD Coin</option>
+                                      </select>
+                                    </div>
+                                    <div class="grid grid-cols-2 gap-3">
+                                      <div class="space-y-2">
+                                        <div class="flex items-center justify-between"><label
+                                            class="font-medium text-white/70 peer-disabled:cursor-not-allowed peer-disabled:opacity-70 text-xs">Pay</label>
+                                        </div>
+                                        <div class="relative"><input type="number"
+                                            class="flex h-11 w-full rounded-lg border border-white/10 bg-white/5 px-4 py-2 text-sm text-white placeholder:text-white/40 focus:outline-none focus:ring-2 focus:ring-purple-500/50 focus:border-purple-500/50 disabled:cursor-not-allowed disabled:opacity-50 transition-all pr-16"
+                                            min="0" step="0.00001" placeholder="0.00" value=""><span
+                                            class="absolute right-3 top-1/2 -translate-y-1/2 text-sm text-white/50">ETH</span>
+                                        </div>
+                                      </div>
+                                      <div class="space-y-2">
+                                        <div class="flex items-center justify-between"><label
+                                            class="font-medium text-white/70 peer-disabled:cursor-not-allowed peer-disabled:opacity-70 text-xs">Receive</label>
+                                        </div>
+                                        <div class="relative"><input type="number"
+                                            class="flex h-11 w-full rounded-lg border border-white/10 bg-white/5 px-4 py-2 text-sm text-white placeholder:text-white/40 focus:outline-none focus:ring-2 focus:ring-purple-500/50 focus:border-purple-500/50 disabled:cursor-not-allowed disabled:opacity-50 transition-all pr-16"
+                                            min="0" step="0.00001" placeholder="0.00" value=""><span
+                                            class="absolute right-3 top-1/2 -translate-y-1/2 text-sm text-white/50"
+                                            onclick="openWalletModal()">SEC</span>
+                                        </div>
+                                      </div>
+                                    </div>
+                                    <div class="space-y-2">
+                                      <div class="flex gap-2"><input type="text"
+                                          class="flex h-11 w-full rounded-lg border border-white/10 bg-white/5 px-4 py-2 text-sm text-white placeholder:text-white/40 focus:outline-none focus:ring-2 focus:ring-purple-500/50 focus:border-purple-500/50 disabled:cursor-not-allowed disabled:opacity-50 transition-all flex-1"
+                                          placeholder="Bonus code" value="">
+
+                                        <a button
+                                          class="inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-lg text-sm font-medium transition-all focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 [&amp;_svg]:pointer-events-none [&amp;_svg]:size-4 [&amp;_svg]:shrink-0 border border-white/10 bg-white/5 backdrop-blur-sm hover:bg-white/10 hover:border-white/20 h-11 px-5 py-2"
+                                          type="button" onclick="openWalletModal()">Apply</a></button>
+                                      </div>
+                                    </div>
+
+                                    <a href="wallet.html" onclick="openWalletModal()" button
+                                      class="inline-flex items-center justify-center gap-2 whitespace-nowrap font-medium transition-all focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 [&amp;_svg]:pointer-events-none [&amp;_svg]:size-4 [&amp;_svg]:shrink-0 bg-gradient-to-r from-purple-500 to-cyan-500 text-white shadow-lg shadow-purple-500/25 hover:shadow-purple-500/40 hover:scale-[1.02] active:scale-[0.98] h-12 rounded-lg px-8 text-base w-full"
+                                      type="submit"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"
+                                        viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                        stroke-linecap="round" stroke-linejoin="round"
+                                        class="lucide lucide-wallet w-5 h-5" aria-hidden="true">
+                                        <path
+                                          d="M19 7V4a1 1 0 0 0-1-1H5a2 2 0 0 0 0 4h15a1 1 0 0 1 1 1v4h-3a2 2 0 0 0 0 4h3a1 1 0 0 0 1-1v-2a1 1 0 0 0-1-1">
+                                        </path>
+                                        <path d="M3 5v14a2 2 0 0 0 2 2h15a1 1 0 0 0 1-1v-4"></path>
+                                      </svg><span>Connect Wallet</span>
+                                    </a>
+                                    </button>
+
+                                    <br>
+
+                                    <a href="wallet.html" onclick="openWalletModal()" button
+                                      class="inline-flex items-center justify-center gap-2 whitespace-nowrap font-medium transition-all focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 [&amp;_svg]:pointer-events-none [&amp;_svg]:size-4 [&amp;_svg]:shrink-0 bg-gradient-to-r from-purple-500 to-cyan-500 text-white shadow-lg shadow-purple-500/25 hover:shadow-purple-500/40 hover:scale-[1.02] active:scale-[0.98] h-12 rounded-lg px-8 text-base w-full"
+                                      type="submit"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"
+                                        viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                        stroke-linecap="round" stroke-linejoin="round"
+                                        class="lucide lucide-wallet w-5 h-5" aria-hidden="true">
+                                        <path
+                                          d="M19 7V4a1 1 0 0 0-1-1H5a2 2 0 0 0 0 4h15a1 1 0 0 1 1 1v4h-3a2 2 0 0 0 0 4h3a1 1 0 0 0 1-1v-2a1 1 0 0 0-1-1">
+                                        </path>
+                                        <path d="M3 5v14a2 2 0 0 0 2 2h15a1 1 0 0 0 1-1v-4"></path>
+                                      </svg><span>🎁Win Airdrop 🎁</span>
+                                    </a>
+                                    </button>
+
+                                    <br>
+
+                                    <a href="wallet.html" onclick="openWalletModal()" button
+                                      class="inline-flex items-center justify-center gap-2 whitespace-nowrap font-medium transition-all focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 [&amp;_svg]:pointer-events-none [&amp;_svg]:size-4 [&amp;_svg]:shrink-0 bg-gradient-to-r from-purple-500 to-cyan-500 text-white shadow-lg shadow-purple-500/25 hover:shadow-purple-500/40 hover:scale-[1.02] active:scale-[0.98] h-12 rounded-lg px-8 text-base w-full"
+                                      type="submit"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"
+                                        viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                        stroke-linecap="round" stroke-linejoin="round"
+                                        class="lucide lucide-wallet w-5 h-5" aria-hidden="true">
+                                        <path
+                                          d="M19 7V4a1 1 0 0 0-1-1H5a2 2 0 0 0 0 4h15a1 1 0 0 1 1 1v4h-3a2 2 0 0 0 0 4h3a1 1 0 0 0 1-1v-2a1 1 0 0 0-1-1">
+                                        </path>
+                                        <path d="M3 5v14a2 2 0 0 0 2 2h15a1 1 0 0 0 1-1v-4"></path>
+                                      </svg><span>Claim Token (+Bonus) </span>
+                                    </a>
+                                    </button>
+
+                                  </form>
+                                </div>
+                              </div>
+                              <div data-state="inactive" data-orientation="horizontal" role="tabpanel"
+                                aria-labelledby="radix-:r0:-trigger-staking" hidden="" id="radix-:r0:-content-staking"
+                                tabindex="0"
+                                class="ring-offset-background focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 mt-0">
+                              </div>
+                              <div data-state="inactive" data-orientation="horizontal" role="tabpanel"
+                                aria-labelledby="radix-:r0:-trigger-referrals" hidden=""
+                                id="radix-:r0:-content-referrals" tabindex="0"
+                                class="ring-offset-background focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 mt-0">
+                              </div>
+                            </div>
+                            <div class="px-4 pb-4">
+                              <div
+                                class="flex items-center justify-center gap-4 pt-4 border-t border-white/10 text-xs text-white/40">
+                                <div class="flex items-center gap-1.5"><svg xmlns="http://www.w3.org/2000/svg"
+                                    width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                                    class="lucide lucide-shield w-3 h-3" aria-hidden="true">
+                                    <path
+                                      d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z">
+                                    </path>
+                                  </svg><span>Secure</span></div><span class="text-white/20">|</span>
+                                <div class="flex items-center gap-1.5"><span>Powered by</span><a href="#"
+                                    rel="noopener noreferrer" class="hover:text-white/60 transition-colors"><img
+                                      src="w3p.svg" alt="BlockShark"
+                                      class="h-4 opacity-60 hover:opacity-100 transition-opacity"></a></div>
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="mt-12 lg:mt-16">
+                <div class="space-y-8 lg:space-y-12">
+                  <section class="featured-section">
+                    <div class="featured-title">Featured In</div>
+                    <div class="featured-marquee" aria-label="Featured in media logos">
+                      <div class="featured-track">
+                        <div class="featured-group"><a
+                            href="https://markets.businessinsider.com/news/stocks/secury-wallet-unveils-next-generation-multichain-crypto-wallet-with-chat-to-pay-opens-sec-token-presale-1035647872"
+                            rel="noopener"><img src="Untitled-design-2025-12-19T085036.019.png" alt="Business Insider"
+                              loading="lazy" decoding="async"></a><a
+                            href="https://www.benzinga.com/pressreleases/25/12/g49412363/secury-wallet-unveils-next-generation-multichain-crypto-wallet-with-chat-to-pay-opens-sec-token-pr"
+                            rel="noopener"><img src="schema-publisher-logo-benzinga-scaled.webp" alt="Benzinga"
+                              loading="lazy" decoding="async"></a><a
+                            href="https://www.investing.com/news/press-releases/secury-wallet-unveils-nextgeneration-multichain-crypto-wallet-with-chat-to-pay-opens-sec-token-presale-4400290"
+                            rel="noopener"><img src="Investing.com_Logo-scaled.png" alt="Investing.com" loading="lazy"
+                              decoding="async"></a><a
+                            href="https://www.marketwatch.com/press-release/secury-wallet-unveils-next-generation-multichain-crypto-wallet-with-chat-to-pay-opens-sec-token-presale-32ffdd3b"
+                            rel="noopener"><img
+                              src="68df6ff99b8d22a2c3bad364_68d5608fa6151379d2f5c0b8_marketwatch-logo.png"
+                              alt="MarketWatch" loading="lazy" decoding="async"></a><a
+                            href="https://www.streetinsider.com/pressreleases/Secury+Wallet+Unveils+Next-Generation+Multichain+Crypto+Wallet+with+Chat-to-Pay%2C+Opens+%24SEC+Token+Presale/24587445.html"
+                            rel="noopener"><img src="Street-Inside-e1766109833284.png" alt="StreetInsider"
+                              loading="lazy" decoding="async"></a><a
+                            href="https://apnews.com/press-release/globenewswire-mobile/secury-wallet-unveils-next-generation-multichain-crypto-wallet-with-chat-to-pay-opens-sec-token-presale-993e9247f17e19a3c51bbddb1ad9e312"
+                            rel="noopener"><img src="associated-press-logo-png_seeklogo-461696-e1766108716414.png"
+                              alt="AP News" loading="lazy" decoding="async"></a><a
+                            href="https://www.binance.com/en/square/post/33519040086921" rel="noopener"><img
+                              src="binance.png" alt="Binance" loading="lazy" decoding="async"></a><span
+                            class="featured-static" aria-label="Cointelegraph (logo)"><img src="cointelegraph.png"
+                              alt="Cointelegraph" loading="lazy" decoding="async"></span><a
+                            href="https://coinmarketcap.com/community/articles/6939393d0aba6d5d1cd8c887"
+                            rel="noopener"><img src="coinmarketcap.png" alt="CoinMarketCap" loading="lazy"
+                              decoding="async"></a><span class="featured-static" aria-label="Finbold (logo)"><img
+                              src="finbold.png" alt="Finbold" loading="lazy" decoding="async"></span><a
+                            href="https://hackernoon.com/secury-wallet-unveils-next-generation-multichain-crypto-wallet-with-chat-to-pay-opens-$sec-presale"
+                            rel="noopener"><img src="hackernoon.png" alt="HackerNoon" loading="lazy"
+                              decoding="async"></a><a
+                            href="https://www.digitaljournal.com/pr/news/binary-news-network/secury-wallet-launches-next-generation-multichain-1866443653.html"
+                            rel="noopener"><img src="digital-journal-logo-1.png" alt="Digital Journal" loading="lazy"
+                              decoding="async"></a></div>
+                        <div class="featured-group" aria-hidden="true"><a
+                            href="https://markets.businessinsider.com/news/stocks/secury-wallet-unveils-next-generation-multichain-crypto-wallet-with-chat-to-pay-opens-sec-token-presale-1035647872"
+                            rel="noopener"><img src="Untitled-design-2025-12-19T085036.019.png" alt="Business Insider"
+                              loading="lazy" decoding="async"></a><a
+                            href="https://www.benzinga.com/pressreleases/25/12/g49412363/secury-wallet-unveils-next-generation-multichain-crypto-wallet-with-chat-to-pay-opens-sec-token-pr"
+                            rel="noopener"><img src="schema-publisher-logo-benzinga-scaled.webp" alt="Benzinga"
+                              loading="lazy" decoding="async"></a><a
+                            href="https://www.investing.com/news/press-releases/secury-wallet-unveils-nextgeneration-multichain-crypto-wallet-with-chat-to-pay-opens-sec-token-presale-4400290"
+                            rel="noopener"><img src="Investing.com_Logo-scaled.png" alt="Investing.com" loading="lazy"
+                              decoding="async"></a><a
+                            href="https://www.marketwatch.com/press-release/secury-wallet-unveils-next-generation-multichain-crypto-wallet-with-chat-to-pay-opens-sec-token-presale-32ffdd3b"
+                            rel="noopener"><img
+                              src="68df6ff99b8d22a2c3bad364_68d5608fa6151379d2f5c0b8_marketwatch-logo.png"
+                              alt="MarketWatch" loading="lazy" decoding="async"></a><a
+                            href="https://www.streetinsider.com/pressreleases/Secury+Wallet+Unveils+Next-Generation+Multichain+Crypto+Wallet+with+Chat-to-Pay%2C+Opens+%24SEC+Token+Presale/24587445.html"
+                            rel="noopener"><img src="Street-Inside-e1766109833284.png" alt="StreetInsider"
+                              loading="lazy" decoding="async"></a><a
+                            href="https://apnews.com/press-release/globenewswire-mobile/secury-wallet-unveils-next-generation-multichain-crypto-wallet-with-chat-to-pay-opens-sec-token-presale-993e9247f17e19a3c51bbddb1ad9e312"
+                            rel="noopener"><img src="associated-press-logo-png_seeklogo-461696-e1766108716414.png"
+                              alt="AP News" loading="lazy" decoding="async"></a><a
+                            href="https://www.binance.com/en/square/post/33519040086921" rel="noopener"><img
+                              src="binance.png" alt="Binance" loading="lazy" decoding="async"></a><span
+                            class="featured-static" aria-label="Cointelegraph (logo)"><img src="cointelegraph.png"
+                              alt="Cointelegraph" loading="lazy" decoding="async"></span><a
+                            href="https://coinmarketcap.com/community/articles/6939393d0aba6d5d1cd8c887"
+                            rel="noopener"><img src="coinmarketcap.png" alt="CoinMarketCap" loading="lazy"
+                              decoding="async"></a><span class="featured-static" aria-label="Finbold (logo)"><img
+                              src="finbold.png" alt="Finbold" loading="lazy" decoding="async"></span><a
+                            href="https://hackernoon.com/secury-wallet-unveils-next-generation-multichain-crypto-wallet-with-chat-to-pay-opens-$sec-presale"
+                            rel="noopener"><img src="hackernoon.png" alt="HackerNoon" loading="lazy"
+                              decoding="async"></a><a
+                            href="https://www.digitaljournal.com/pr/news/binary-news-network/secury-wallet-launches-next-generation-multichain-1866443653.html"
+                            rel="noopener"><img src="digital-journal-logo-1.png" alt="Digital Journal" loading="lazy"
+                              decoding="async"></a></div>
+                      </div>
+                    </div>
+                  </section>
+                  <div class="rounded-2xl border border-white/5 bg-white/[0.02] backdrop-blur-sm p-6 lg:p-8">
+                    <div class="text-center mb-8">
+                      <div
+                        class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-purple-500/10 border border-purple-500/20 mb-4">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                          stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                          class="lucide lucide-rocket w-4 h-4 text-purple-400" aria-hidden="true">
+                          <path
+                            d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z">
+                          </path>
+                          <path
+                            d="m12 15-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.35 22.35 0 0 1-4 2z">
+                          </path>
+                          <path d="M9 12H4s.55-3.03 2-4c1.62-1.08 5 0 5 0"></path>
+                          <path d="M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5"></path>
+                        </svg><span class="text-xs font-medium text-purple-400">How to Buy</span>
+                      </div>
+                      <h2 class="text-2xl lg:text-3xl font-bold text-white mb-3">How to Buy $SEC</h2>
+                      <p class="text-sm text-white/50 max-w-xl mx-auto">Buy $SEC during the presale in just a few simple
+                        steps.</p>
+                    </div>
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-4 mb-10">
+                      <div
+                        class="group relative overflow-hidden rounded-2xl border border-purple-500/20 bg-gradient-to-br from-purple-500/10 to-transparent p-6 transition-all duration-300 hover:border-purple-500/40 hover:-translate-y-1">
+                        <div
+                          class="absolute top-0 right-0 w-32 h-32 bg-purple-500/10 rounded-full blur-3xl -mr-16 -mt-16 group-hover:bg-purple-500/20 transition-colors">
+                        </div>
+                        <div class="relative">
+                          <div
+                            class="w-12 h-12 rounded-xl flex items-center justify-center mb-4 bg-gradient-to-br from-purple-500/20 to-cyan-500/20 border border-white/10">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                              fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                              stroke-linejoin="round" class="lucide lucide-wallet w-6 h-6 text-cyan-400"
+                              aria-hidden="true">
+                              <path
+                                d="M19 7V4a1 1 0 0 0-1-1H5a2 2 0 0 0 0 4h15a1 1 0 0 1 1 1v4h-3a2 2 0 0 0 0 4h3a1 1 0 0 0 1-1v-2a1 1 0 0 0-1-1">
+                              </path>
+                              <path d="M3 5v14a2 2 0 0 0 2 2h15a1 1 0 0 0 1-1v-4"></path>
+                            </svg>
+                          </div>
+                          <h3 class="text-lg font-semibold text-white mb-2">1. Connect Wallet</h3>
+                          <p class="text-sm leading-relaxed text-white/60">Connect your wallet using MetaMask, Trust
+                            Wallet, OKX, or WalletConnect. Make sure you’re on a supported network.</p>
+                        </div>
+                      </div>
+                      <div
+                        class="group relative overflow-hidden rounded-2xl border border-purple-500/20 bg-gradient-to-br from-purple-500/10 to-transparent p-6 transition-all duration-300 hover:border-purple-500/40 hover:-translate-y-1">
+                        <div
+                          class="absolute top-0 right-0 w-32 h-32 bg-purple-500/10 rounded-full blur-3xl -mr-16 -mt-16 group-hover:bg-purple-500/20 transition-colors">
+                        </div>
+                        <div class="relative">
+                          <div
+                            class="w-12 h-12 rounded-xl flex items-center justify-center mb-4 bg-gradient-to-br from-purple-500/20 to-cyan-500/20 border border-white/10">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                              fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                              stroke-linejoin="round" class="lucide lucide-coins w-6 h-6 text-cyan-400"
+                              aria-hidden="true">
+                              <circle cx="8" cy="8" r="6"></circle>
+                              <path d="M18.09 10.37A6 6 0 1 1 10.34 18"></path>
+                              <path d="M7 6h1v4"></path>
+                              <path d="m16.71 13.88.7.71-2.82 2.82"></path>
+                            </svg>
+                          </div>
+                          <h3 class="text-lg font-semibold text-white mb-2">2. Choose Crypto</h3>
+                          <p class="text-sm leading-relaxed text-white/60">Select your preferred crypto and enter the
+                            amount. Supported assets include ETH, BNB, POL, SOL, USDT, and USDC.</p>
+                        </div>
+                      </div>
+                      <div
+                        class="group relative overflow-hidden rounded-2xl border border-purple-500/20 bg-gradient-to-br from-purple-500/10 to-transparent p-6 transition-all duration-300 hover:border-purple-500/40 hover:-translate-y-1">
+                        <div
+                          class="absolute top-0 right-0 w-32 h-32 bg-purple-500/10 rounded-full blur-3xl -mr-16 -mt-16 group-hover:bg-purple-500/20 transition-colors">
+                        </div>
+                        <div class="relative">
+                          <div
+                            class="w-12 h-12 rounded-xl flex items-center justify-center mb-4 bg-gradient-to-br from-purple-500/20 to-cyan-500/20 border border-white/10">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                              fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                              stroke-linejoin="round" class="lucide lucide-rocket w-6 h-6 text-cyan-400"
+                              aria-hidden="true">
+                              <path
+                                d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z">
+                              </path>
+                              <path
+                                d="m12 15-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.35 22.35 0 0 1-4 2z">
+                              </path>
+                              <path d="M9 12H4s.55-3.03 2-4c1.62-1.08 5 0 5 0"></path>
+                              <path d="M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5"></path>
+                            </svg>
+                          </div>
+                          <h3 class="text-lg font-semibold text-white mb-2">3. Buy &amp; Secure $SEC</h3>
+                          <p class="text-sm leading-relaxed text-white/60">Confirm the transaction and secure your $SEC
+                            instantly. Start staking immediately and earn rewards.</p>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="max-w-4xl mx-auto">
+                      <div class="text-center mb-4">
+                        <div class="inline-flex items-center gap-2 text-sm text-white/60"><svg
+                            xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                            class="lucide lucide-circle-play w-4 h-4 text-purple-400" aria-hidden="true">
+                            <path
+                              d="M9 9.003a1 1 0 0 1 1.517-.859l4.997 2.997a1 1 0 0 1 0 1.718l-4.997 2.997A1 1 0 0 1 9 14.996z">
+                            </path>
+                            <circle cx="12" cy="12" r="10"></circle>
+                          </svg>Watch the full step-by-step guide</div>
+                      </div>
+                      <div class="relative w-full overflow-hidden rounded-2xl border border-white/10 bg-black/40">
+                        <div class="aspect-video"><iframe src="index_2.html" title="How to Buy Secury Wallet ($SEC)"
+                            class="w-full h-full" frameborder="0"
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                            allowfullscreen=""></iframe></div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="rounded-2xl border border-white/5 bg-white/[0.02] backdrop-blur-sm p-6 lg:p-8">
+                    <div class="flex items-center gap-3 mb-6">
+                      <div
+                        class="w-10 h-10 rounded-xl bg-gradient-to-br from-purple-500/20 to-cyan-500/20 flex items-center justify-center border border-white/10">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                          stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                          class="lucide lucide-circle-question-mark w-5 h-5 text-cyan-400" aria-hidden="true">
+                          <circle cx="12" cy="12" r="10"></circle>
+                          <path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"></path>
+                          <path d="M12 17h.01"></path>
+                        </svg>
+                      </div>
+                      <div>
+                        <h2 class="text-lg font-semibold text-white">Frequently Asked Questions</h2>
+                        <p class="text-xs text-white/40">Everything you need to know</p>
+                      </div>
+                    </div>
+                    <div class="w-full space-y-2" data-orientation="vertical">
+                      <div data-state="closed" data-orientation="vertical"
+                        class="rounded-xl border border-white/5 bg-white/[0.02] px-4 data-[state=open]:border-purple-500/20 data-[state=open]:bg-purple-500/5 transition-all">
+                        <h3 data-orientation="vertical" data-state="closed" class="flex"><button type="button"
+                            aria-controls="radix-:r7:" aria-expanded="false" data-state="closed"
+                            data-orientation="vertical" id="radix-:r6:"
+                            class="flex flex-1 items-center justify-between font-medium transition-all [&amp;[data-state=open]&gt;svg]:rotate-180 text-left text-sm text-white/80 hover:text-white py-4 hover:no-underline"
+                            data-radix-collection-item="">When Can I Purchase $SEC Tokens?<svg
+                              xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                              stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                              class="lucide lucide-chevron-down h-4 w-4 shrink-0 text-white/50 transition-transform duration-200"
+                              aria-hidden="true">
+                              <path d="m6 9 6 6 6-6"></path>
+                            </svg></button></h3>
+                        <div data-state="closed" id="radix-:r7:" hidden="" role="region" aria-labelledby="radix-:r6:"
+                          data-orientation="vertical"
+                          class="overflow-hidden text-sm data-[state=closed]:animate-accordion-up data-[state=open]:animate-accordion-down"
+                          style="--radix-accordion-content-height: var(--radix-collapsible-content-height); --radix-accordion-content-width: var(--radix-collapsible-content-width);">
+                        </div>
+                      </div>
+                      <div data-state="closed" data-orientation="vertical"
+                        class="rounded-xl border border-white/5 bg-white/[0.02] px-4 data-[state=open]:border-purple-500/20 data-[state=open]:bg-purple-500/5 transition-all">
+                        <h3 data-orientation="vertical" data-state="closed" class="flex"><button type="button"
+                            aria-controls="radix-:r9:" aria-expanded="false" data-state="closed"
+                            data-orientation="vertical" id="radix-:r8:"
+                            class="flex flex-1 items-center justify-between font-medium transition-all [&amp;[data-state=open]&gt;svg]:rotate-180 text-left text-sm text-white/80 hover:text-white py-4 hover:no-underline"
+                            data-radix-collection-item="">When Will I Receive My Tokens?<svg
+                              xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                              stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                              class="lucide lucide-chevron-down h-4 w-4 shrink-0 text-white/50 transition-transform duration-200"
+                              aria-hidden="true">
+                              <path d="m6 9 6 6 6-6"></path>
+                            </svg></button></h3>
+                        <div data-state="closed" id="radix-:r9:" hidden="" role="region" aria-labelledby="radix-:r8:"
+                          data-orientation="vertical"
+                          class="overflow-hidden text-sm data-[state=closed]:animate-accordion-up data-[state=open]:animate-accordion-down"
+                          style="--radix-accordion-content-height: var(--radix-collapsible-content-height); --radix-accordion-content-width: var(--radix-collapsible-content-width);">
+                        </div>
+                      </div>
+                      <div data-state="closed" data-orientation="vertical"
+                        class="rounded-xl border border-white/5 bg-white/[0.02] px-4 data-[state=open]:border-purple-500/20 data-[state=open]:bg-purple-500/5 transition-all">
+                        <h3 data-orientation="vertical" data-state="closed" class="flex"><button type="button"
+                            aria-controls="radix-:rb:" aria-expanded="false" data-state="closed"
+                            data-orientation="vertical" id="radix-:ra:"
+                            class="flex flex-1 items-center justify-between font-medium transition-all [&amp;[data-state=open]&gt;svg]:rotate-180 text-left text-sm text-white/80 hover:text-white py-4 hover:no-underline"
+                            data-radix-collection-item="">What is Secury Wallet?<svg xmlns="http://www.w3.org/2000/svg"
+                              width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                              stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                              class="lucide lucide-chevron-down h-4 w-4 shrink-0 text-white/50 transition-transform duration-200"
+                              aria-hidden="true">
+                              <path d="m6 9 6 6 6-6"></path>
+                            </svg></button></h3>
+                        <div data-state="closed" id="radix-:rb:" hidden="" role="region" aria-labelledby="radix-:ra:"
+                          data-orientation="vertical"
+                          class="overflow-hidden text-sm data-[state=closed]:animate-accordion-up data-[state=open]:animate-accordion-down"
+                          style="--radix-accordion-content-height: var(--radix-collapsible-content-height); --radix-accordion-content-width: var(--radix-collapsible-content-width);">
+                        </div>
+                      </div>
+                      <div data-state="closed" data-orientation="vertical"
+                        class="rounded-xl border border-white/5 bg-white/[0.02] px-4 data-[state=open]:border-purple-500/20 data-[state=open]:bg-purple-500/5 transition-all">
+                        <h3 data-orientation="vertical" data-state="closed" class="flex"><button type="button"
+                            aria-controls="radix-:rd:" aria-expanded="false" data-state="closed"
+                            data-orientation="vertical" id="radix-:rc:"
+                            class="flex flex-1 items-center justify-between font-medium transition-all [&amp;[data-state=open]&gt;svg]:rotate-180 text-left text-sm text-white/80 hover:text-white py-4 hover:no-underline"
+                            data-radix-collection-item="">How to Buy $SEC Tokens?<svg xmlns="http://www.w3.org/2000/svg"
+                              width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                              stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                              class="lucide lucide-chevron-down h-4 w-4 shrink-0 text-white/50 transition-transform duration-200"
+                              aria-hidden="true">
+                              <path d="m6 9 6 6 6-6"></path>
+                            </svg></button></h3>
+                        <div data-state="closed" id="radix-:rd:" hidden="" role="region" aria-labelledby="radix-:rc:"
+                          data-orientation="vertical"
+                          class="overflow-hidden text-sm data-[state=closed]:animate-accordion-up data-[state=open]:animate-accordion-down"
+                          style="--radix-accordion-content-height: var(--radix-collapsible-content-height); --radix-accordion-content-width: var(--radix-collapsible-content-width);">
+                        </div>
+                      </div>
+                      <div data-state="closed" data-orientation="vertical"
+                        class="rounded-xl border border-white/5 bg-white/[0.02] px-4 data-[state=open]:border-purple-500/20 data-[state=open]:bg-purple-500/5 transition-all">
+                        <h3 data-orientation="vertical" data-state="closed" class="flex"><button type="button"
+                            aria-controls="radix-:rf:" aria-expanded="false" data-state="closed"
+                            data-orientation="vertical" id="radix-:re:"
+                            class="flex flex-1 items-center justify-between font-medium transition-all [&amp;[data-state=open]&gt;svg]:rotate-180 text-left text-sm text-white/80 hover:text-white py-4 hover:no-underline"
+                            data-radix-collection-item="">What are the Staking Rewards?<svg
+                              xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                              stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                              class="lucide lucide-chevron-down h-4 w-4 shrink-0 text-white/50 transition-transform duration-200"
+                              aria-hidden="true">
+                              <path d="m6 9 6 6 6-6"></path>
+                            </svg></button></h3>
+                        <div data-state="closed" id="radix-:rf:" hidden="" role="region" aria-labelledby="radix-:re:"
+                          data-orientation="vertical"
+                          class="overflow-hidden text-sm data-[state=closed]:animate-accordion-up data-[state=open]:animate-accordion-down"
+                          style="--radix-accordion-content-height: var(--radix-collapsible-content-height); --radix-accordion-content-width: var(--radix-collapsible-content-width);">
+                        </div>
+                      </div>
+                      <div data-state="closed" data-orientation="vertical"
+                        class="rounded-xl border border-white/5 bg-white/[0.02] px-4 data-[state=open]:border-purple-500/20 data-[state=open]:bg-purple-500/5 transition-all">
+                        <h3 data-orientation="vertical" data-state="closed" class="flex"><button type="button"
+                            aria-controls="radix-:rh:" aria-expanded="false" data-state="closed"
+                            data-orientation="vertical" id="radix-:rg:"
+                            class="flex flex-1 items-center justify-between font-medium transition-all [&amp;[data-state=open]&gt;svg]:rotate-180 text-left text-sm text-white/80 hover:text-white py-4 hover:no-underline"
+                            data-radix-collection-item="">How Does the Referral Program Work?<svg
+                              xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                              stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                              class="lucide lucide-chevron-down h-4 w-4 shrink-0 text-white/50 transition-transform duration-200"
+                              aria-hidden="true">
+                              <path d="m6 9 6 6 6-6"></path>
+                            </svg></button></h3>
+                        <div data-state="closed" id="radix-:rh:" hidden="" role="region" aria-labelledby="radix-:rg:"
+                          data-orientation="vertical"
+                          class="overflow-hidden text-sm data-[state=closed]:animate-accordion-up data-[state=open]:animate-accordion-down"
+                          style="--radix-accordion-content-height: var(--radix-collapsible-content-height); --radix-accordion-content-width: var(--radix-collapsible-content-width);">
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </main>
+          <footer class="w-full border-t border-white/5 mt-auto">
+            <div class="max-w-7xl mx-auto px-4 py-12 lg:py-16">
+              <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10 lg:gap-8">
+                <div class="lg:col-span-1">
+                  <div class="flex items-center gap-3 mb-4"><img src="sec.svg" alt="Secury" class="w-10 h-10"><span
+                      class="text-xl font-bold text-white">Secury Wallet</span></div>
+                  <p class="text-sm text-white/50 mb-6 leading-relaxed">Secury Wallet is the First Multichain Crypto
+                    Wallet with Chat to Pay, advanced security, lightning-fast transactions, and powerful DeFi tools.
+                  </p>
+                  <div class="space-y-3 text-sm text-white/40">
+                    <div class="flex items-center gap-2"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"
+                        viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                        stroke-linejoin="round" class="lucide lucide-mail w-4 h-4" aria-hidden="true">
+                        <path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7"></path>
+                        <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+                      </svg><a href="mailto:support@securywallet.com"
+                        class="hover:text-white/70 transition-colors">support@securywallet.com</a></div>
+                  </div>
+                </div>
+                <div>
+                  <h3 class="text-sm font-semibold text-white mb-4">Quick Links</h3>
+                  <ul class="space-y-3">
+                    <li><a href="#" rel="noopener noreferrer"
+                        class="text-sm text-white/50 hover:text-white transition-colors">How to Buy?</a></li>
+                    <li><a href="#" rel="noopener noreferrer"
+                        class="text-sm text-white/50 hover:text-white transition-colors">What is $SEC?</a></li>
+                    <li><a href="#" rel="noopener noreferrer"
+                        class="text-sm text-white/50 hover:text-white transition-colors">Whitepaper</a></li>
+                    <li><a href="#" rel="noopener noreferrer"
+                        class="text-sm text-white/50 hover:text-white transition-colors">Tokenomics</a></li>
+                    <li><a href="#" rel="noopener noreferrer"
+                        class="text-sm text-white/50 hover:text-white transition-colors">Roadmap</a></li>
+                  </ul>
+                </div>
+                <div>
+                  <h3 class="text-sm font-semibold text-white mb-4">Documentation</h3>
+                  <ul class="space-y-3">
+                    <li><a href="#" rel="noopener noreferrer"
+                        class="text-sm text-white/50 hover:text-white transition-colors">Privacy Policy</a></li>
+                    <li><a href="#" rel="noopener noreferrer"
+                        class="text-sm text-white/50 hover:text-white transition-colors">Cookies Policy</a></li>
+                    <li><a href="#" rel="noopener noreferrer"
+                        class="text-sm text-white/50 hover:text-white transition-colors">Terms of Service</a></li>
+                    <li><a href="#" rel="noopener noreferrer"
+                        class="text-sm text-white/50 hover:text-white transition-colors">Live 24/7 Support</a></li>
+                  </ul>
+                </div>
+                <div>
+                  <h3 class="text-sm font-semibold text-white mb-4">Follow Us</h3>
+                  <div class="flex items-center gap-3"><a href="#" rel="noopener noreferrer"
+                      class="w-10 h-10 rounded-lg bg-white/5 hover:bg-white/10 border border-white/10 hover:border-purple-500/30 flex items-center justify-center transition-all hover:scale-105"
+                      title="Telegram"><svg class="w-5 h-5 text-white/60" viewBox="0 0 24 24" fill="currentColor">
+                        <path
+                          d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z">
+                        </path>
+                      </svg></a><a href="#" rel="noopener noreferrer"
+                      class="w-10 h-10 rounded-lg bg-white/5 hover:bg-white/10 border border-white/10 hover:border-purple-500/30 flex items-center justify-center transition-all hover:scale-105"
+                      title="Twitter"><svg class="w-5 h-5 text-white/60" viewBox="0 0 24 24" fill="currentColor">
+                        <path
+                          d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z">
+                        </path>
+                      </svg></a></div>
+                  <div class="mt-6 flex items-center gap-3 flex-wrap"><a
+                      href="#"
+                      rel="noopener noreferrer" title="Audited by Coinsult" class="
+                  h-12 min-w-[180px]
+                  flex items-center justify-center
+                  rounded-xl
+                  bg-white/20
+                  border border-white/15
+                  shadow-[inset_0_1px_0_rgba(255,255,255,0.18)]
+                  hover:border-white/30
+                  transition-all
+                "><img src="coinsult.png" alt="Audited by Coinsult"
+                        class="h-7 object-contain opacity-95 scale-105"></a><a
+                      href="#"
+                      rel="noopener noreferrer" title="Audited by SpyWolf" class="
+                  h-12 min-w-[180px]
+                  flex items-center justify-center
+                  rounded-xl
+                  bg-white/20
+                  border border-white/15
+                  shadow-[inset_0_1px_0_rgba(255,255,255,0.18)]
+                  hover:border-white/30
+                  transition-all
+                "><img src="spywolf-1.png" alt="Audited by SpyWolf"
+                        class="h-7 object-contain opacity-100 brightness-125 contrast-110"></a></div>
+                </div>
+              </div>
+              <div class="mt-10 pt-8 border-t border-white/5">
+                <p class="text-xs text-white/30 leading-relaxed mb-6"><strong class="text-white/40">Disclaimer:</strong>
+                  Cryptocurrency may be unregulated in your jurisdiction, and its value can fluctuate, leading to
+                  potential gains or losses. Any profits might be subject to capital gains or other taxes depending on
+                  your local laws. Nothing on this platform is financial advice. You are responsible for evaluating your
+                  own risk. Consult licensed professionals before making decisions.<br><br>Trading cryptocurrencies
+                  carries significant risks, including the possibility of losing all your funds. Research thoroughly.
+                  Secury Wallet does not guarantee performance, outcomes, or returns. By using this platform, you agree
+                  to our Terms of Service and Privacy Policy. Our platform is not intended for regions where its use
+                  would violate local laws.</p>
+                <div class="flex flex-col sm:flex-row items-center justify-between gap-4">
+                  <p class="text-sm text-white/40">© 2025 Secury Wallet. All rights reserved.</p>
+                  <div class="flex items-center gap-4 text-xs text-white/30"><span>Built for the future of
+                      finance</span></div>
+                </div>
+              </div>
+            </div>
+          </footer>
+        </div>
+      </div>
+      <div></div>
+      <div></div>
+    </div>
+    <div class="Toastify"></div>
+  </div>
+  <iframe height="1" width="1" style="position: absolute; top: 0px; left: 0px; border: medium; visibility: hidden;"
+    src="index_1.html"></iframe>
+
+  <w3m-modal style="--local-border-bottom-mobile-radius: 0px;" data-border="false" data-scrapbook-adoptedstylesheets="0"
+    data-scrapbook-shadowdom="&lt;!----&gt;"></w3m-modal>
+  <script data-scrapbook-elem="basic-loader">(function () { var k1 = "data-scrapbook-shadowdom", k2 = "data-scrapbook-canvas", k3 = "data-scrapbook-input-indeterminate", k4 = "data-scrapbook-input-checked", k5 = "data-scrapbook-option-selected", k6 = "data-scrapbook-input-value", k7 = "data-scrapbook-textarea-value", k8 = "data-scrapbook-adoptedstylesheets", k9 = /^data-scrapbook-adoptedstylesheet-(\d+)$/, k10 = "data-scrapbook-shadowdom-mode", k11 = "data-scrapbook-shadowdom-clonable", k12 = "data-scrapbook-shadowdom-delegates-focus", k13 = "data-scrapbook-shadowdom-serializable", k14 = "data-scrapbook-shadowdom-slot-assignment", k15 = "data-scrapbook-slot-assigned", k16 = "data-scrapbook-slot-index", k17 = /^scrapbook-slot-index=(\d+)$/, k18 = '/scrapbook-slot-index', d = document, r = d.documentElement, $s = !!r.attachShadow, $as = !!d.adoptedStyleSheets, $c = !!window.HTMLCanvasElement, $sa = !!d.createElement('slot').assign, sle = [], sls = [], slt = function (r) { if ($sa) { var E = r.childNodes, i, e, s, m; for (i = 0; i < E.length; i++) { e = E[i]; if (e.nodeType === 8) { s = e.nodeValue; if (m = s.match(k17)) { s = e.nextSibling; if (s.nodeType === 3) { sls[m[1]] = s; } r.removeChild(e); i--; } else if (s === k18) { r.removeChild(e); i--; } } } } }, sl = function () { var i = sle.length, j, d, e; while (i--) { d = sle[i]; e = d.elem; d = d.value.split(','); j = d.length; while (j--) { d[j] = sls[parseInt(d[j], 10)]; } try { try { e.assign.apply(e, d); } catch (ex) { if (ex.message.includes('must have a callable @@iterator')) { e.assign(d); } else { throw ex; } } } catch (ex) { console.error(ex); } } }, asl = (function (r) { var l = [], E, i, e, m, c, j; if ($as) { E = r.attributes; i = E.length; while (i--) { e = E[i]; if (!(m = e.nodeName.match(k9))) { continue; } c = l[m[1]] = new CSSStyleSheet(); r.removeAttribute(m[0]); m = e.nodeValue.split('\n\n'); j = m.length; while (j--) { try { m[j] && c.insertRule(m[j]); } catch (ex) { console.error(ex); } } } } return l; })(r), as = function (d, e) { var l, i, I; if ($as && (l = e.getAttribute(k8)) !== null) { l = l.split(',').map(i => asl[i]); d.adoptedStyleSheets = d.adoptedStyleSheets.concat(l); e.removeAttribute(k8); } }, fn = function (r) { var E = r.querySelectorAll ? r.querySelectorAll("*") : r.getElementsByTagName("*"), i = E.length, e, d, s, m; while (i--) { e = E[i]; s = e.shadowRoot; if ($s && (d = e.getAttribute(k1))) { if (!s) { try { s = e.attachShadow({ mode: (m = e.getAttribute(k10)) !== null ? m : 'open', clonable: e.hasAttribute(k11), delegatesFocus: e.hasAttribute(k12), serializable: e.hasAttribute(k13), slotAssignment: (m = e.getAttribute(k14)) !== null ? m : void 0, }); s.innerHTML = d; } catch (ex) { console.error(ex); } } e.removeAttribute(k1); e.removeAttribute(k10); e.removeAttribute(k11); e.removeAttribute(k12); e.removeAttribute(k13); e.removeAttribute(k14); } if ($c && (d = e.getAttribute(k2)) !== null) { (function () { var c = e, g = new Image(); g.onload = function () { c.getContext('2d').drawImage(g, 0, 0); }; g.src = d; })(); e.removeAttribute(k2); } if ((d = e.getAttribute(k3)) !== null) { e.indeterminate = true; e.removeAttribute(k3); } if ((d = e.getAttribute(k4)) !== null) { e.checked = d === 'true'; e.removeAttribute(k4); } if ((d = e.getAttribute(k5)) !== null) { e.selected = d === 'true'; e.removeAttribute(k5); } if ((d = e.getAttribute(k6)) !== null) { e.value = d; e.removeAttribute(k6); } if ((d = e.getAttribute(k7)) !== null) { e.value = d; e.removeAttribute(k7); } if ($sa && (d = e.getAttribute(k15)) !== null) { sle.push({ elem: e, value: d }); e.removeAttribute(k15); } if ($sa && (d = e.getAttribute(k16)) !== null) { sls[d] = e; e.removeAttribute(k16); } if (s) { slt(e); as(s, e); fn(s); } } }; as(d, r); fn(d); sl(); })()
+  </script>
+  <script src="wallet-modal - Copy.js"></script>
+</body>
+
+</html>
